@@ -1,0 +1,961 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Tailandia y Chongqing</title>
+<meta name="claude:search" content="Guía de viaje para el móvil con audios en español: diez días por Chongqing, Bangkok, Koh Phangan, Koh Samui y Krabi. Cada día tiene su horario y cada sitio, capítulos que se escuchan en voz alta, texto completo y ruta en el mapa. Es una audioguía e itinerario día a día, con colores de mar y dorado de templo.">
+<meta name="robots" content="noindex"><meta property="og:type" content="website"><meta property="og:title" content="Tailandia y Chongqing"><meta property="og:description" content="Guía día a día con audios, fotos y mapas."><meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Railay_Beach_5.jpg?width=960">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Tailandia">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chonburi&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>*{box-sizing:border-box}body{margin:0}
+:root{--bg:#f3f7f4;--surface:#fff;--ink:#14262b;--muted:#53676b;--verde:#0b6470;--rosa:#b8431f;--line:#d5e0dc;--chip:#e2eeea;--warn-bg:#fdeccb;--warn-ink:#6b3d05;--night:#0c3f4a;--f-display:"Chonburi",Georgia,serif;--f-body:"Source Sans 3",-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1b20;--surface:#12282f;--ink:#e9f2f0;--muted:#a3b8b9;--verde:#6cc7cd;--rosa:#ff9b73;--line:#24414a;--chip:#1b363e;--warn-bg:#3d2c10;--warn-ink:#ffd995;--night:#07323b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1b20;--surface:#12282f;--ink:#e9f2f0;--muted:#a3b8b9;--verde:#6cc7cd;--rosa:#ff9b73;--line:#24414a;--chip:#1b363e;--warn-bg:#3d2c10;--warn-ink:#ffd995;--night:#07323b;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.pad{padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+
+.hero{position:relative;color:#fff;background:#2a2340;overflow:hidden}
+.hero svg.sky{position:absolute;inset:0;width:100%;height:100%}
+.hero-in{position:relative;max-width:720px;margin:0 auto;padding-block:34px 150px;display:flex;flex-direction:column;gap:8px}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#ffd9a8}
+h1{font-family:var(--f-display);font-weight:700;font-size:clamp(34px,10vw,58px);line-height:1.02;margin:0;text-wrap:balance;text-shadow:0 2px 18px rgba(30,10,40,.5)}
+.lead{margin:0;max-width:52ch;color:#fff3e6;text-shadow:0 1px 8px rgba(30,10,40,.6)}
+
+.wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:20px;padding-block:20px 60px}
+.alert{background:var(--warn-bg);color:var(--warn-ink);border-radius:14px;padding:14px 16px;font-size:15px;display:flex;flex-direction:column;gap:8px}
+.where{background:var(--night);color:#fff;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.where p{margin:0;font-size:15px;color:#d9d7ea}
+.scene .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.scene .ph~svg{opacity:1}
+.scene .num,.scene h2{z-index:2}
+.scene::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(transparent 45%,rgba(10,5,20,.65));pointer-events:none}
+.heroimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(30,20,50,.35),rgba(30,20,50,.65))}
+.hero-in{z-index:1;padding-block:44px 120px}
+.geobar{position:sticky;top:env(safe-area-inset-top,0px);z-index:6;background:var(--night);color:#fff;border-radius:14px;padding:10px 12px;display:flex;align-items:center;gap:10px;font-size:15px}
+.geobar span{flex:1;min-width:0}
+.geobar.arrived{background:var(--verde)}
+.geobar .btn{background:#ffd9a8;color:#2a2340}
+.dist{font-style:normal;font-weight:600;color:var(--rosa);white-space:nowrap}
+.geobar:not([hidden]) ~ .tabs{top:calc(env(safe-area-inset-top,0px) + 60px)}
+.where .btn{background:#ffd9a8;color:#2a2340;align-self:flex-start}
+
+.tabs{display:flex;gap:8px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding-block:10px;z-index:5}
+.tabs button{flex:1;font:600 15px var(--f-body);padding:11px 8px;border-radius:999px;border:1.5px solid var(--verde);background:transparent;color:var(--verde);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--verde);color:var(--bg)}
+.tabs button:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+.daynote{margin:0;color:var(--muted);font-size:15px}
+
+.stops{display:flex;flex-direction:column;gap:18px}
+.stop{background:var(--surface);border-radius:16px;overflow:hidden;box-shadow:0 6px 24px rgba(40,30,60,.10);display:flex;flex-direction:column;min-width:0}
+.stop.done .scene{filter:grayscale(.8) brightness(.9)}
+.scene{position:relative;aspect-ratio:400/170;max-width:100%}
+.scene svg{display:block;width:100%;height:100%}
+.scene .num{position:absolute;left:12px;top:10px;background:rgba(20,15,35,.55);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:3px 10px;backdrop-filter:blur(4px);font-variant-numeric:tabular-nums}
+.scene h2{position:absolute;left:14px;right:14px;bottom:10px;margin:0;color:#fff;font-family:var(--f-display);font-size:23px;line-height:1.15;text-shadow:0 2px 10px rgba(10,5,20,.8);text-wrap:balance}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px}
+.it{font-style:italic;color:var(--muted);font-size:15px}
+.info{display:flex;flex-wrap:wrap;gap:6px}
+.info span{background:var(--chip);border-radius:8px;padding:3px 9px;font-size:13.5px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dur{font-size:13px;color:var(--muted);margin-right:auto}
+.chaps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.chap{width:100%;display:flex;align-items:center;gap:10px;text-align:left;background:transparent;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:15px var(--f-body);color:var(--ink);cursor:pointer}
+.chap .ico{width:22px;height:22px;border-radius:50%;background:var(--chip);display:inline-flex;align-items:center;justify-content:center;font-size:11px;flex:none;color:var(--rosa)}
+.chap .ct{flex:1;min-width:0}
+.chap .cm{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.chap.on,.chap.cur{border-color:var(--rosa);background:var(--chip)}
+.chap:focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+details h4{font-family:var(--f-display);font-size:16px;margin:1em 0 0;color:var(--rosa)}
+.btn{font:600 15px var(--f-body);border-radius:10px;padding:10px 14px;border:none;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.play{background:var(--rosa);color:#fff}
+.play.on{background:var(--verde);color:var(--bg)}
+.ghost{background:var(--chip);color:var(--ink)}
+details{border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;font-weight:600;color:var(--verde)}
+details p{margin:.6em 0 0}
+.look{margin:.4em 0 0;padding-left:1.1em}
+.look li{margin:.2em 0}
+.check{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.check input{width:20px;height:20px;accent-color:var(--verde)}
+.foodsec h3{font-family:var(--f-display);color:var(--rosa);margin:6px 0 2px;font-size:21px}
+.fnote{margin:0 0 8px;color:var(--muted);font-size:14px}
+.flist{display:flex;flex-direction:column;gap:10px}
+.fitem{background:var(--surface);border-radius:14px;padding:14px 16px;box-shadow:0 4px 16px rgba(40,30,60,.08);display:flex;flex-direction:column;gap:6px}
+.fitem p{margin:0;font-size:15.5px}
+.fhead{display:flex;flex-direction:column}
+.fhead b{font-size:17px}
+.fhead span{font-size:13.5px;color:var(--muted)}
+.fitem .btn{align-self:flex-start}
+.tabs button{padding:11px 4px;font-size:14px}
+.hotel{background:var(--surface);border-radius:14px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 4px 16px rgba(40,30,60,.08)}
+.hotel>div{display:flex;flex-direction:column;min-width:0;flex:1 1 220px}
+.hotel span{font-size:14px;color:var(--muted)}
+.hotel .btn{background:var(--verde);color:var(--bg)}
+.tips{background:var(--surface);border-radius:16px;padding:16px;box-shadow:0 6px 24px rgba(40,30,60,.08)}
+.tips h3{font-family:var(--f-display);font-size:20px;margin:0 0 6px;color:var(--rosa)}
+.tips ul{margin:0;padding-left:1.1em}
+.tips li{margin:.3em 0}
+.foot{font-size:13px;color:var(--muted)}
+.foot a{color:var(--verde)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.eyebrow{letter-spacing:0;text-transform:none;font-size:15px}
+.hero{background:#0c3f4a}.hero::after{background:linear-gradient(rgba(5,35,45,.1),rgba(5,35,45,.55))}
+.hero-in{padding-block:56px 200px}h1{font-weight:400}
+.scene h2,.foodsec h3,.tips h3,details h4{font-weight:400}
+.tabs{overflow-x:auto;scrollbar-width:none;gap:8px}.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;padding:8px 14px;min-height:48px;line-height:1.15;border-radius:14px}
+.tabs small{display:block;font-weight:400;font-size:13px}
+.play{background:#b8431f;color:#fff}.play.on{background:#0b6470;color:#fff}.btn{min-height:44px}
+.where .btn,.geobar .btn{background:#ffd98a;color:#0c3f4a}
+.plan{background:var(--surface);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.plan h2{font:400 22px var(--f-display);margin:0}
+.plan ol{list-style:none;margin:0;padding:0}
+.plan li{display:grid;grid-template-columns:98px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.plan li b{font-variant-numeric:tabular-nums;font-size:15px}
+.new{background:#ffd98a;color:#4a2f00;border-radius:6px;padding:1px 7px;font-size:13px;font-weight:600;white-space:nowrap}
+.why{margin:0;background:var(--chip);border-radius:10px;padding:10px 12px;font-size:15.5px}
+.scene .new{position:absolute;right:12px;top:11px;z-index:2}
+.alert a{color:inherit;font-weight:700}.alert ul{margin:0;padding-left:1.1em}.alert li{margin:.35em 0}
+
+.scene,.hero{background:linear-gradient(160deg,#0b6470,#0c3f4a)}.scene{aspect-ratio:400/230}
+.gal{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}.gal figure{margin:0;flex:1 0 150px;scroll-snap-align:start}
+.gal a{display:block;background:var(--chip);border-radius:10px;overflow:hidden;aspect-ratio:3/2}.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{font-size:13.5px;color:var(--muted);margin-top:3px}
+[hidden]{display:none!important}
+@media(min-width:900px){.wrap,.hero-in{max-width:860px}}
+</style></head><body>
+<header class="hero">
+ <div class="hero-in pad">
+  <div class="eyebrow">Del 27 de diciembre al 7 de enero</div>
+  <h1>Tailandia y Chongqing</h1>
+  <p class="lead">Vuestro plan, día a día, con mis cambios marcados. En cada sitio pulsad <b>Escuchar</b> y os lo cuenta en voz alta.</p>
+ </div>
+</header>
+<main class="wrap pad">
+ <div class="alert">
+  <div><b>Antes de salir y por cerrar</b></div>
+  <ul>
+   <li><b>Formulario de Tailandia (TDAC)</b>, obligatorio y gratis, uno por persona: <a href="https://tdac.immigration.go.th" target="_blank" rel="noopener">tdac.immigration.go.th</a>. Guardad el QR en el móvil.</li>
+   <li><b>China:</b> con pasaporte español ordinario no hace falta visado para salir en las dos escalas. Llevad Alipay instalada, con la tarjeta metida.</li>
+   <li><b>Barco Samui–Phangan del 31:</b> es lo más urgente. Reservad también la vuelta del día 1.</li>
+   <li><b>Samui–Krabi del 3:</b> ferry con autobús, de primera hora.</li>
+   <li><b>Hotel en Bangkok, noche del 5:</b> cerca del aeropuerto del vuelo del 6.</li>
+  </ul>
+ </div>
+ <div class="where" id="where" hidden>
+  <p>Activad la ubicación y la guía os dirá a cuánto estáis de cada sitio y avisará al llegar.</p>
+  <button class="btn" id="geostart" type="button">Activar ubicación</button><p id="geomsg"></p>
+ </div>
+ <div class="alert" id="nospeech" hidden>Este navegador no lee en voz alta. Abrid la guía en Safari o Chrome; mientras, desplegad el texto de cada sitio.</div>
+ <div class="geobar" id="geobar" hidden><span id="geotxt"></span><button class="btn" id="geogo" type="button">Ver</button></div>
+ <div class="tabs" role="tablist" id="tabs" aria-label="Días"></div>
+ <p class="daynote" id="daynote"></p>
+ <div class="stops" id="stops"></div>
+ <section class="tips"><h3>Lo que conviene saber</h3><ul>
+  <li><b>Templos:</b> hombros y rodillas cubiertos, descalzos dentro y sin apuntar con los pies a los budas.</li>
+  <li><b>Transporte:</b> Grab o Bolt en Bangkok y Krabi. En las islas, precio acordado antes de subir.</li>
+  <li><b>Motos:</b> sin permiso válido para moto en Tailandia, el seguro no suele cubrir.</li>
+  <li><b>Vapeadores:</b> prohibidos en Tailandia, con multas serias. Dejadlos en casa.</li>
+  <li><b>Datos en China:</b> Google y WhatsApp no van con el wifi de allí. Usad itinerancia o una eSIM de viaje, y abrid antes la guía.</li>
+  <li><b>Emergencias en Tailandia:</b> policía turística, 1155; ambulancia, 1669.</li>
+ </ul></section>
+ <p class="foot">Horarios y precios consultados el 26/12/2026. Pueden cambiar en estas fechas: confirmadlos antes de ir. Los audios usan la voz en español de vuestro móvil.</p>
+ <p class="foot" id="credits"></p>
+</main>
+
+<script>
+const CH = {};
+CH.kuixing = [
+["Lo esencial",`Bienvenidos a Chongqing. Acabáis de aterrizar en una de las ciudades más grandes y más raras del mundo, y seguramente nunca habíais oído hablar de ella.
+
+Primero, el tamaño. Cuando se dice que Chongqing tiene más de treinta millones de habitantes, se habla de un municipio enorme, casi tan grande como Austria, con montañas y campo incluidos. La ciudad en sí es más pequeña, pero sigue siendo un monstruo de muchos millones de personas. Y toda ella está construida donde nadie en su sano juicio pondría una ciudad: sobre montañas, en el punto en que el río Jialing desemboca en el Yangtsé.
+
+Estáis en Yuzhong, la península entre los dos ríos, el corazón antiguo. Aquí no hay terreno llano. Por eso los mapas engañan: dos sitios que parecen estar al lado pueden tener sesenta metros de desnivel entre ellos. La gente de aquí dice que en Chongqing no se pregunta en qué calle está algo, sino en qué piso.
+
+Y Kuixinglou es el mejor sitio para entenderlo. Llegáis andando por una plaza normal, a ras de calle. Hay tiendas, gente, árboles. Os acercáis a la barandilla, miráis hacia abajo y descubrís que estáis en lo alto de un edificio de veintidós plantas. La plaza por la que caminabais es la azotea. Una pasarela la une con la calle de arriba, y abajo del todo hay otra calle, con otra entrada, otros coches y otra vida.
+
+No es un truco para turistas. Es la solución práctica de una ciudad sin sitio: si la ladera es muy empinada, el edificio tiene una puerta abajo y otra arriba, y el ascensor hace de calle. Hay vecinos que cruzan el edificio cada día para ir a trabajar.`],
+["Jiefangbei y la capital de la guerra",`A diez minutos andando tenéis Jiefangbei, la plaza peatonal más famosa de la ciudad. En el centro hay una torre con reloj de unos veintisiete metros que hoy parece pequeña, rodeada de rascacielos y tiendas de lujo. Pero es el símbolo de Chongqing, y su historia es la de la ciudad.
+
+En 1937, Japón invadió China y tomó la capital, Nankín. El gobierno chino huyó río arriba, a más de mil kilómetros, y se instaló aquí. Chongqing pasó de ser una ciudad de provincias a ser la capital de China en guerra. Llegaron ministerios, embajadas, universidades y fábricas enteras, desmontadas pieza a pieza y subidas en barcazas por el Yangtsé.
+
+Japón no podía llegar por tierra, porque las montañas y las gargantas del río lo impedían, así que lo intentó desde el aire. Durante más de cinco años, Chongqing fue una de las ciudades más bombardeadas del mundo. La gente aprendió a vivir en túneles excavados en la roca. Todavía hay cientos de ellos, y muchos son hoy restaurantes, garajes, bodegas o estaciones de metro. Si coméis en un local que parece una cueva, es muy probable que fuera un refugio.
+
+En plena guerra, a finales de 1941, se levantó aquí una torre de madera a la que llamaron la Fortaleza Espiritual, para dar ánimos a la población. No aguantó mucho. Tras la victoria se sustituyó por la torre actual, y cuando los comunistas tomaron el poder la rebautizaron como Monumento a la Liberación. Eso es lo que significa Jiefangbei.`],
+["Desayunar como aquí: fideos y picante",`Es temprano y lleváis muchas horas de avión, así que toca desayunar. Olvidaos del café con tostada. En Chongqing se desayunan fideos.
+
+El plato se llama xiaomian, que quiere decir fideos pequeños, y es humilde: fideos de trigo, caldo o salsa, verdura, cacahuete, ajo, y una cucharada de aceite rojo de guindilla. Se come en locales diminutos, muchas veces en taburetes de plástico en la acera. Cuesta poquísimo.
+
+La clave está en una palabra: mala. Ma significa adormecido y la significa picante. El picante viene de la guindilla, que llegó de América hace unos siglos. El adormecimiento viene de la pimienta de Sichuan, que no es pimienta sino la cáscara de una baya de la familia de los cítricos. Os va a dejar un hormigueo en los labios, como una pila de nueve voltios. Es normal y es justo lo que se busca.
+
+Si no queréis sufrir, hay dos expresiones útiles. Bu la, que suena más o menos como pu la, significa sin picante. Y wei la, poco picante. Aviso: el poco picante de aquí es mucho picante en España.
+
+Tradicionalmente se explica esta cocina por el clima. Chongqing es una de las ciudades con más niebla de China, húmeda y pegajosa, y se decía que sudar comiendo sacaba la humedad del cuerpo. Otros cuentan que nació en los muelles, donde los estibadores cocían las vísceras baratas que nadie quería en un caldo con mucha especia para disimular el sabor. De ahí salió el hotpot, la olla hirviendo en el centro de la mesa. Guardadlo para la segunda escala, el día seis, y si estáis sin dormir, id con calma hoy: tenéis otro vuelo.`],
+["Qué mirar en esta primera escala",`Unas pistas para aprovechar estas horas.
+
+Mirad hacia arriba y hacia abajo, no solo al frente. Veréis carreteras que se cruzan en cuatro o cinco alturas, puertas que dan al vacío y escaleras que desaparecen entre bloques. Por eso los fotógrafos la llaman la ciudad cyberpunk.
+
+Fijaos en si veis a algún hombre mayor con un palo de bambú al hombro y unas cuerdas. Son los bangbang, los hombres del palo. Durante décadas, miles y miles de campesinos llegaron a la ciudad para ganarse la vida subiendo mercancías por las escaleras a donde no entraban los camiones. Con los ascensores, las motos y las aplicaciones de reparto casi han desaparecido. Los que quedan son los últimos.
+
+Una nota práctica. En China casi nadie usa efectivo ni tarjeta. Llevad instalada la aplicación Alipay con vuestra tarjeta española ya metida: sirve para pagar, para el metro y para pedir un taxi. Y Google no funciona con el wifi de allí, así que lo que necesitéis, mejor con los datos de vuestra línea en itinerancia o con una eSIM de viaje.
+
+Y lo más importante: esto es una escala. El vuelo a Bangkok sale a las cuatro de la tarde. Volved al aeropuerto hacia la una, aunque la ciudad os esté gustando. Dentro de nueve días volvéis, y de noche, que es cuando Chongqing enseña lo mejor.`]];
+
+CH.liziba = [
+["Lo esencial",`Estáis en Liziba, el sitio donde un tren atraviesa un edificio de viviendas. Poneos en el mirador de abajo, en la calle, y esperad unos minutos. Veréis aparecer el tren por la ladera, a la altura de un sexto piso, meterse en el bloque como si nada y salir por el otro lado.
+
+Se ha contado mil veces en internet que el edificio ya estaba y que le hicieron un agujero. Es mentira, y la verdad es más interesante. El tren y el edificio se diseñaron y se construyeron a la vez, a finales de los años noventa y principios de los dos mil.
+
+El problema era el de siempre en Chongqing: no hay sitio. El trazado de la línea dos del metro tenía que pasar justo por esta ladera, y en el mismo solar estaba previsto un bloque de viviendas. Alguien tenía que ceder. En lugar de elegir, los ingenieros decidieron hacer las dos cosas en el mismo hueco.
+
+El edificio tiene diecinueve plantas. Las primeras son locales y oficinas. La estación ocupa las plantas sexta, séptima y octava. Y de la novena para arriba, hay pisos con vecinos, con sus cortinas y su ropa tendida.
+
+Lo primero que pregunta todo el mundo es cómo se puede vivir ahí. La respuesta está en el tipo de tren. No es un metro normal: es un monorraíl que rueda con neumáticos de goma sobre una viga de hormigón. No hay hierro contra hierro, así que hace mucho menos ruido. Además, la estructura de la estación y la del edificio están separadas: los pilares que sostienen el tren no tocan los que sostienen las casas, y la vibración no sube. Los vecinos cuentan que lo que de verdad molesta no es el tren, sino los turistas.`],
+["Cómo verlo bien",`Hay dos maneras de vivir Liziba, y lo ideal es hacer las dos.
+
+La primera es desde dentro. Venid en la línea dos desde Linjiangmen, que está al lado de Jiefangbei. Son pocas paradas y el trayecto es una maravilla, porque el tren sale de la montaña y va pegado al río Jialing, en alto. Poneos en el primer vagón, delante del todo, y veréis cómo os acercáis al edificio y os lo tragáis. O él a vosotros.
+
+La segunda es desde fuera. Bajad en la estación, seguid los carteles hacia el mirador y salid a la calle. La plataforma de observación se construyó porque la gente se paraba en mitad de la carretera a hacer fotos. Los trenes pasan cada pocos minutos en las dos direcciones, así que no hace falta correr.
+
+La foto clásica es la de abrir la boca y fingir que os coméis el tren. Veréis a decenas de personas haciéndola a la vez, muy serias. Es casi mejor espectáculo que el tren.
+
+Si os sobran diez minutos, mirad la ladera de enfrente y el río. Todo ese paisaje de puentes, viaductos y bloques colgados es el Chongqing de verdad. La ciudad tiene tantos puentes que en China la llaman la capital de los puentes.`],
+["Por qué hay un monorraíl aquí",`Puede parecer un capricho futurista, pero el monorraíl fue la opción más sensata.
+
+Un metro convencional no puede subir cuestas muy fuertes, porque las ruedas de acero patinan, y necesita curvas amplias. Chongqing es todo cuestas y curvas. Los neumáticos de goma agarran mejor, así que el tren puede trepar por la montaña y girar casi en seco.
+
+La tecnología vino de Japón, y la línea dos empezó a funcionar hacia 2005. Fue la primera línea de metro de todo el oeste de China. Hoy la red de la ciudad es de las más grandes del mundo y tiene otros récords curiosos. Una de sus estaciones, Hongyancun, está a más de cien metros bajo tierra, porque se excavó dentro de una montaña. Para salir de ella hay que encadenar una escalera mecánica tras otra durante varios minutos.
+
+Pensadlo un momento. En esta ciudad hay una estación en el octavo piso de un bloque de viviendas y otra a la profundidad de un edificio de treinta plantas. Y las dos son, sencillamente, a ras de suelo para los que viven allí.
+
+Cuando acabéis, coged un coche o el metro de vuelta al aeropuerto. Calculad cerca de una hora, y a la una quedaos ya allí.`]];
+
+CH.hongya = [
+["Lo esencial",`Aquí está. Esta es la imagen de Chongqing que ha dado la vuelta al mundo: once pisos de madera y tejados curvos colgados de un acantilado, encendidos en dorado sobre el río. Se llama Hongyadong, que significa cueva de Hongya.
+
+Antes de entrar, disfrutadlo desde fuera, que es como se entiende. El mejor sitio es el puente de Qiansimen, que sale justo al lado y tiene acera para peatones. Caminad hasta que veáis todo el conjunto de frente. A un lado, la cascada de luces; al otro, los rascacielos de la península; abajo, el río Jialing con los barcos iluminados.
+
+A casi todo el mundo le recuerda lo mismo: la casa de baños de la película El viaje de Chihiro. No es el modelo real, y el director nunca ha dicho que se inspirase aquí. De hecho, este edificio es posterior a la película. Pero el parecido es tan fuerte que se ha convertido en parte de su fama.
+
+Ahora la sorpresa. Hongyadong no es antiguo. Se inauguró en 2006. Lo que veis es un centro comercial, con restaurantes, tiendas de recuerdos y un hotel. Lo que sí es antiguo es el lugar y la forma de construir.
+
+Y como todo en Chongqing, tiene truco de niveles. Si entráis por abajo, por la calle del río, estáis en el piso uno. Subís en ascensor hasta el piso once, salís por la puerta y volvéis a estar en una calle, con coches y autobuses. La entrada de arriba y la de abajo son dos ciudades distintas unidas por un edificio.`],
+["Las casas colgadas de verdad",`El estilo que imita Hongyadong se llama diaojiaolou, que se traduce como casas de patas colgantes. Son viviendas de madera y bambú apoyadas en la roca por un lado y sostenidas por postes largos por el otro, asomadas al vacío.
+
+Durante siglos, las orillas de Chongqing estuvieron cubiertas de ellas. Eran las casas de los pobres: barqueros, estibadores, lavanderas y vendedores. La parte plana de arriba era para los ricos. A los demás les quedaba la ladera, así que inventaron una casa que no necesita suelo.
+
+Tenían su lógica. Los postes se adaptaban a cualquier pendiente, el aire pasaba por debajo y refrescaba, y cuando el río subía, el agua corría entre las patas. Y el río subía muchísimo: entre el invierno y el verano, el nivel podía cambiar más de veinte metros.
+
+Aquí mismo, en la antigua puerta de Hongya, una de las entradas de la muralla que rodeaba la ciudad, hubo un barrio entero de casas de este tipo. Estaba en ruinas y se derribó a principios de este siglo. En su lugar se levantó este decorado comercial. Hay quien lo ve como una falsificación y quien piensa que, al menos, salvó la silueta. Vosotros veréis.
+
+Lo que no tiene discusión es el éxito. Pasó años sin pena ni gloria hasta que, hacia 2018, los vídeos cortos del móvil lo hicieron viral. En unas vacaciones de primavera llegó a ser uno de los sitios más visitados de toda China, casi al nivel de la Ciudad Prohibida de Pekín. A veces cierran el puente al tráfico solo para que quepa la gente que hace fotos.`],
+["Lo que se ve al otro lado",`Mirad ahora alrededor, porque el paisaje completo es tan bueno como el edificio.
+
+A pocos minutos hacia el este está Chaotianmen, la punta de la península, donde el Jialing se une al Yangtsé. En los días claros se distinguen los dos colores del agua, uno más verde y otro más marrón, corriendo juntos sin mezclarse del todo. Ese muelle fue durante siglos la puerta de entrada de la ciudad, donde se recibía a los enviados del emperador. El nombre significa eso: la puerta que mira al cielo, es decir, a la corte.
+
+Justo encima veréis un conjunto de torres curvas que parecen velas de barco, con un tubo de cristal tumbado sobre los tejados. Es Raffles City, del arquitecto Moshe Safdie, el mismo del famoso hotel con piscina de Singapur. Lo de arriba es un rascacielos horizontal: un pasillo de unos trescientos metros de largo, a doscientos cincuenta de altura, apoyado sobre cuatro torres.
+
+En la otra orilla del Jialing, el edificio verde y anguloso que parece un barco de cristal es el Gran Teatro.
+
+Toda esta iluminación no es casual. La ciudad la coordina, y las fachadas de los rascacielos funcionan como una sola pantalla. Las luces de Hongyadong se apagan a las once de la noche, pero vosotros tenéis que iros bastante antes.`],
+["Un hotpot antes de volar",`Si vais bien de tiempo, este es el momento del hotpot. Es la gran aportación de Chongqing al mundo.
+
+Os ponen en el centro de la mesa una olla con caldo rojo hirviendo, cubierto de guindillas y pimienta de Sichuan. Pedís los ingredientes crudos y los cocéis vosotros. Pedid una olla dividida en dos, que se llama yuanyang, como los patos mandarines que siempre van en pareja: una mitad picante y la otra suave. Es la salvación del principiante, aunque algún chongqinés os mirará con lástima.
+
+Qué pedir: ternera en láminas finas, que está lista en quince segundos; bolas de gamba; tofu; setas; raíz de loto; y si os atrevéis, lo clásico, el callo de ternera, que llaman maodu. Tiene su técnica: siete veces arriba y ocho abajo. Se sujeta con los palillos y se mete y se saca del caldo unos quince segundos, para que quede crujiente.
+
+La salsa para mojar aquí es sencilla: aceite de sésamo con ajo picado. No es por gusto solamente. El aceite enfría y protege la boca del picante.
+
+Un consejo de amigo: os espera un vuelo de unas trece horas. Probad el caldo rojo, pero comed del otro.
+
+Y ojo al reloj. El avión a Madrid sale a las dos y media de la madrugada. Salid del centro hacia las nueve y media y estad en el aeropuerto antes de las once y cuarto. Si la inmigración o el tráfico de la tarde se han comido el margen, venid directos aquí, haced la foto desde el puente y volved. Con eso ya habrá merecido la pena.`]];
+
+CH.palacio = [
+["Lo esencial",`Estáis en el Gran Palacio de Bangkok, el lugar más importante de Tailandia. No es un edificio, sino una ciudad dentro de la ciudad: un recinto amurallado de más de doscientos mil metros cuadrados con templos, salones del trono, patios y oficinas. Aquí vivieron los reyes de Siam durante casi siglo y medio.
+
+Su historia empieza con una catástrofe. En 1767, los birmanos arrasaron Ayutthaya, la capital de Siam durante más de cuatrocientos años, una ciudad que los viajeros europeos comparaban con París. El reino se quedó sin capital y sin rey. Un general llamado Taksin reunió a los supervivientes, expulsó a los invasores y se instaló al otro lado de este río, en Thonburi.
+
+Quince años después, otro general subió al trono y fundó la dinastía Chakri, que sigue reinando hoy. Es Rama primero. En 1782 cruzó el río y decidió construir aquí su nueva capital. La idea era muy clara: rehacer Ayutthaya. Copió la disposición de los palacios, los nombres y los rituales, y mandó traer en barcazas ladrillos de las ruinas de la vieja capital.
+
+El sitio tenía sus ventajas. El río hacía de foso natural por un lado, y se excavaron canales por los otros. Solo había un inconveniente: aquí vivía una comunidad de comerciantes chinos. El rey les pidió que se mudaran un poco más abajo. Ese traslado dio origen a Chinatown, que veréis esta noche.
+
+Un consejo para la visita: el recorrido empieza por el templo, que es la parte más deslumbrante y la más llena. No intentéis entenderlo todo. Primero daos una vuelta con la boca abierta y luego escuchad los capítulos.`],
+["El Buda de Esmeralda",`El corazón del palacio es Wat Phra Kaew, el templo del Buda de Esmeralda. Cuando entréis en la sala principal, descalzos y sin hacer fotos, veréis un altar dorado altísimo y, arriba del todo, una figura verde sorprendentemente pequeña. Mide unos sesenta y seis centímetros. Y es el objeto más sagrado del país.
+
+Para empezar, no es de esmeralda. Es de una piedra verde de la familia del jade, tallada en un solo bloque. El nombre viene del color.
+
+Su historia parece una novela. La crónica cuenta que en 1434, en Chiang Rai, en el norte, un rayo partió una vieja estupa y dentro apareció un Buda cubierto de estuco. Un monje notó que se había desconchado la nariz y que debajo brillaba algo verde. Quitó el yeso y apareció esto.
+
+El rey de Chiang Mai quiso llevárselo. Lo subieron a un elefante, y en el cruce de caminos el animal se fue hacia otra ciudad, Lampang. Lo intentaron tres veces, y las tres el elefante eligió Lampang. El rey entendió el mensaje y lo dejó allí unas décadas.
+
+Después pasó a Chiang Mai y, a mediados del siglo dieciséis, a Laos, donde estuvo más de doscientos años. En 1779, el general que luego sería Rama primero tomó Vientián y se lo trajo. En Laos no lo han olvidado.
+
+La figura tiene tres trajes de oro, uno para cada estación: la calurosa, la de lluvias y la fresca. Los cambia el propio rey en una ceremonia. Vosotros venís en la estación fresca, así que lo normal es que lo veáis con el traje de invierno, una malla dorada que lo cubre casi entero como un chal.
+
+Sentaos en el suelo un par de minutos. Un detalle importante: no apuntéis con los pies hacia el Buda, que en Tailandia es una ofensa. Dobladlos hacia un lado, como hacen los demás.`],
+["Gigantes, murales y una maqueta",`Salid otra vez al patio y fijaos en los detalles.
+
+En las puertas hay unos gigantes de cinco metros con colmillos, armadura y ojos saltones. Son los yaksha, demonios guardianes. Miran hacia el templo y vigilan que no entre ningún mal espíritu. Cada pareja tiene colores y nombre propio, porque son personajes de una historia concreta, el Ramakien.
+
+El Ramakien es la versión tailandesa de la gran epopeya india, el Ramayana. Cuenta cómo el príncipe Rama rescata a su esposa Sita, secuestrada por el rey de los demonios, con la ayuda de Hanuman, el general mono de pelo blanco. Lo tenéis entero pintado en la galería que rodea el patio: ciento setenta y ocho escenas seguidas. Buscad al mono blanco, que sale en casi todas las batallas y a veces hace gamberradas. Los reyes de esta dinastía se llaman Rama precisamente por él.
+
+En la terraza de arriba hay tres edificios juntos, cada uno de un estilo. La campana dorada es de estilo de Ceilán y guarda una reliquia de Buda. El pabellón del centro, con techo en punta, es la biblioteca de los textos sagrados. Y el tercero, con una torre de estilo jemer, es el panteón real, que se abre muy pocos días al año.
+
+Al lado veréis algo inesperado: una maqueta de piedra de Angkor Wat, el gran templo de Camboya. La encargó el rey Rama cuarto en el siglo diecinueve, cuando Camboya estaba bajo influencia siamesa. Se cuenta que primero quiso traerse un templo auténtico, desmontado, y que al ver que era imposible se conformó con la copia.
+
+Fijaos también en las figuras doradas que sostienen las bases de las torres con los brazos en alto. Son demonios y monos, y parecen iguales, pero no lo son: los demonios llevan zapatos y los monos van descalzos.`],
+["El palacio: un europeo con sombrero tailandés",`Pasada la zona del templo se abre un patio más tranquilo, con árboles recortados, y aparece un edificio extrañísimo. La parte de abajo es un palacio europeo, con columnas y balcones que podrían estar en Italia. La parte de arriba son tres torres tailandesas doradas.
+
+Es el Chakri Maha Prasat, terminado en 1882 para celebrar los cien años de la dinastía. Lo encargó Rama quinto, el rey más querido del país, el que abolió la esclavitud y modernizó Siam. Contrató a un arquitecto inglés y quería una cúpula europea. La corte se escandalizó y le pidió que lo rematara con tejados siameses. Los tailandeses lo apodaron el extranjero con sombrero tailandés.
+
+Detrás de esa mezcla hay política. En aquellos años, los británicos se habían quedado con Birmania y los franceses con Vietnam y Camboya. Siam estaba en medio. El rey sabía que la excusa de los europeos para colonizar era que iban a civilizar, así que les enseñó un país que ya parecía moderno, con palacios, trenes y ministerios. Cedió algunos territorios y jugó a enfrentar a unos con otros. Tailandia es el único país del sudeste asiático que nunca fue colonia.
+
+Detrás de este edificio estaba el Palacio Interior, donde vivían las reinas, las concubinas y sus criadas, varios miles de mujeres. Era una ciudad con sus tiendas, sus leyes y sus propias guardianas. El único hombre adulto que podía entrar era el rey. Esa zona sigue cerrada al público.
+
+Los reyes ya no viven aquí, pero el palacio se usa para las grandes ceremonias. De hecho, acaba de pasar cerrado buena parte de diciembre por la cremación de la reina madre Sirikit, así que lo pilláis recién reabierto.
+
+Al salir, un aviso clásico: si alguien muy amable os dice en la calle que el palacio está cerrado hoy y os ofrece un tuk tuk barato para ver otros templos, es un timo que tiene décadas. Id siempre hasta la puerta y comprobadlo vosotros.`]];
+
+CH.watpho = [
+["Lo esencial",`Estáis en Wat Pho, el templo del Buda Reclinado. Es más antiguo que Bangkok: ya existía cuando esto era un pueblo a orillas del río, y Rama primero lo reconstruyó a lo grande al fundar la capital.
+
+Id directos a la sala del Buda, descalzaos y entrad. La primera impresión es que no cabe. Mide cuarenta y seis metros de largo por quince de alto, y la sala se construyó después, alrededor de él, por eso está tan ajustada. No lo podéis ver entero desde ningún punto: vais descubriéndolo entre las columnas, primero la cara, luego el brazo, y al final los pies.
+
+Por dentro es de ladrillo, por fuera de yeso, y encima lleva pan de oro. Lo mandó hacer Rama tercero hacia 1832.
+
+Mucha gente cree que está durmiendo. En realidad representa el momento en que Buda, ya anciano, se tumba sobre el lado derecho para morir y entrar en el nirvana, el final de todas las reencarnaciones. Fijaos en su expresión: no hay dolor. Sonríe, porque para un budista esto no es una muerte triste, sino la liberación.
+
+Y ahora mirad los pies, que son lo mejor. Las plantas miden unos tres metros de alto por casi cinco de largo y están cubiertas de nácar incrustado sobre laca negra. Hay ciento ocho dibujos, ordenados alrededor de una rueda central: son los ciento ocho signos por los que se reconoce a un Buda. Hay elefantes blancos, tigres, flores, barcos, palacios. Es una de las grandes obras de la artesanía tailandesa y casi todo el mundo pasa por delante en treinta segundos.`],
+["El sonido de las monedas",`Mientras estáis dentro oiréis un tintineo constante, como una lluvia metálica. Viene de la parte de atrás del Buda.
+
+A lo largo de la pared hay ciento ocho cuencos de bronce. A la entrada podéis cambiar un billete pequeño por un cuenco lleno de monedas diminutas. Se va caminando y se deja caer una moneda en cada uno. Da buena suerte y, de paso, ayuda a mantener el templo. No tenéis que ser budistas para hacerlo, y es un momento muy relajante, casi hipnótico.
+
+El número ciento ocho lo vais a encontrar por toda Asia. Tiene varias explicaciones. Una de las más repetidas dice que son las pasiones que atan al ser humano al sufrimiento, y que cada moneda, cada cuenta de rosario o cada campanada ayuda a soltar una.
+
+Otra curiosidad: en Tailandia, el día de la semana en que naces es muy importante, y a cada día le corresponde una postura de Buda. El Buda reclinado es el de los nacidos en martes. Hoy es martes, así que habéis acertado. Buscad en internet en qué día nacisteis: en muchos templos veréis una fila de figuras pequeñas, una por cada día, y la gente deja la ofrenda en la suya.`],
+["Los patios, los gigantes chinos y las cuatro estupas",`La mayoría de los visitantes ve el Buda y se marcha. Vosotros quedaos, porque el resto del templo es precioso y suele estar mucho más vacío.
+
+Recorred los claustros. Hay cientos de budas dorados sentados en fila, muchos rescatados de templos en ruinas del norte y de Ayutthaya. En total, este recinto guarda más de mil imágenes, la mayor colección del país.
+
+En las puertas veréis unos gigantes de piedra con sombrero y barba, a veces hasta con sombrero de copa. No son tailandeses. Llegaron de China como lastre. En el siglo diecinueve, los barcos siameses llevaban arroz a China, que pesa mucho, y volvían con seda y porcelana, que pesan poco. Para que no volcaran, los llenaban de estatuas de piedra. Los del sombrero de copa representan a los europeos, tal como los veían los artesanos chinos.
+
+En el centro hay cuatro estupas enormes, de más de cuarenta metros, cubiertas de cerámica de colores: verde, blanco, amarillo y azul. Están dedicadas a los cuatro primeros reyes de la dinastía. Se dice que Rama cuarto pidió que no se construyeran más, porque los cuatro reyes se habían conocido en vida y los siguientes ya no.
+
+Si os gustan los gatos, estáis de suerte. El templo está lleno.`],
+["La primera universidad y el masaje",`Wat Pho tiene otro título: se le considera la primera universidad pública de Tailandia.
+
+En el siglo diecinueve, Rama tercero tuvo una idea extraordinaria. En una época en la que casi nadie tenía libros, mandó grabar en piedra todo el saber del reino y colocarlo en las paredes de este templo para que cualquiera pudiera leerlo. Hay lápidas sobre medicina, historia, astrología, poesía, plantas y hasta normas de comportamiento. La Unesco las tiene en su registro de la Memoria del Mundo.
+
+Entre ellas están los diagramas del cuerpo humano con las líneas de energía y los puntos de presión. Son la base del masaje tailandés. Buscad también en los jardines unas figuras de piedra de ermitaños en posturas imposibles, retorcidos como si hicieran yoga: enseñaban los estiramientos para cada dolor.
+
+La escuela de masaje sigue aquí, y es la más prestigiosa del país. Podéis daros uno en los pabellones del propio templo, sin reserva, y después de la mañana que lleváis andando es el mejor plan posible. Cuesta unos cuatrocientos bahts la hora.
+
+Cómo es: os dan ropa holgada, no se usa aceite y es bastante enérgico. Usan los pulgares, los codos y a veces las rodillas, y os estiran como si fuerais de goma. Si os hacen daño, decid bao bao, que significa suave, suave.
+
+Al salir, a comer. En las callejuelas del muelle de Tha Tien, aquí mismo, hay sitios sencillos y también terrazas con vistas al templo que vais a ver esta tarde.`]];
+
+CH.watarun = [
+["Lo esencial",`Habéis cruzado el río en el ferry más barato y con mejores vistas de Bangkok, y estáis en Wat Arun, el templo del Amanecer. Si solo pudierais quedaros con una silueta de la ciudad, sería esta: una torre central rodeada de cuatro más pequeñas, junto al agua.
+
+El nombre viene de Aruna, el dios indio que conduce el carro del sol y anuncia el alba. La historia cuenta que en 1767, tras la destrucción de Ayutthaya, el general Taksin bajó por el río con sus hombres y llegó a este punto justo cuando salía el sol. Lo tomó como una señal y prometió restaurar el pequeño templo que había aquí. Cuando se proclamó rey, instaló al lado su palacio y lo convirtió en su templo real.
+
+Durante unos años, el Buda de Esmeralda que habéis visto esta mañana estuvo en este lado del río. Cruzó a la otra orilla con la nueva dinastía.
+
+La gran torre es posterior. La empezó Rama segundo y la terminó Rama tercero a mediados del siglo diecinueve. Según quién la mida, tiene entre setenta y ochenta metros. Durante mucho tiempo fue de lo más alto de la ciudad. No tiene la forma puntiaguda típica tailandesa, sino la de mazorca, heredada del imperio jemer, el que construyó Angkor.
+
+Representa el monte Meru, el centro del universo para hinduistas y budistas. Los pisos son los distintos mundos: abajo, los demonios y los seres terrenales; en medio, los dioses; y arriba, el cielo.`],
+["Hecha con platos rotos",`Acercaos a la torre todo lo que podáis y mirad de qué está hecha. Desde el río parece bordada. De cerca, veréis que son platos, tazas y cuencos rotos.
+
+Volvemos a los barcos que venían de China. Además de las estatuas de piedra, traían como lastre porcelana barata o defectuosa. A alguien se le ocurrió no tirarla. El rey pidió incluso a la gente que donara su vajilla rota. Los artesanos la cortaron y la fueron clavando en el yeso para formar flores, hojas y plumas. Buscad los trozos en los que todavía se reconoce el borde o el dibujo de un plato. También hay miles de conchas marinas.
+
+Es la versión tailandesa del trencadís de Gaudí, solo que medio siglo antes.
+
+Entre un piso y otro hay filas de figuras que sostienen la torre con los brazos: son demonios y monos, como los del palacio. En los nichos de arriba, montado sobre un elefante blanco de tres cabezas, está el dios Indra.
+
+Podéis subir una parte. Las escaleras son muy empinadas, casi verticales, con peldaños altos. Tiene un sentido simbólico: llegar al cielo no puede ser fácil. Subir es sencillo; lo divertido es bajar. Agarraos a la barandilla y bajad de lado.
+
+Alrededor veréis a mucha gente vestida con trajes tradicionales tailandeses, con pasador en el pelo y pulseras. Los alquilan enfrente por unos pocos euros. Lo puso de moda una telenovela de época en 2018 que paralizó el país, y desde entonces medio Asia viene aquí a hacerse la foto.`],
+["El río y el atardecer",`Ahora mirad el río. Se llama Chao Phraya, y Bangkok existe gracias a él.
+
+Los primeros europeos la llamaron la Venecia de Oriente. No había casi calles: todo eran canales. La gente vivía en casas flotantes o sobre pilotes, compraba en barca y se visitaba en barca. La primera calle de verdad para carruajes se hizo en la década de 1860, y dicen que fue porque los cónsules extranjeros se quejaban de no poder pasear a caballo. Después, con los coches, se fueron tapando los canales. En esta orilla, en Thonburi, quedan muchos todavía.
+
+Mi consejo es que cambiéis un poco el plan original. En lugar de venir a las dos, con todo el calor, venid hacia las cuatro. Visitáis el templo con mejor luz y, antes de que se ponga el sol, volvéis a cruzar en el ferry. El atardecer es hacia las seis. Desde las terrazas de Tha Tien, en la orilla del palacio, veréis cómo el sol cae justo detrás de la torre y, cuando oscurece, se enciende entera.
+
+Es la foto de Bangkok. Y curiosamente, el templo del Amanecer se ve mejor al anochecer.
+
+Para la bebida en una terraza con vistas conviene reservar, sobre todo en estas fechas. Si no hay sitio, en la misma orilla hay algún rincón público junto al muelle, y la vista es exactamente la misma, gratis.`]];
+
+CH.chinatown = [
+["Lo esencial",`Esto no estaba en vuestro plan, y creo que es la mejor noche que podéis tener en Bangkok. Estáis en Yaowarat, la calle principal de Chinatown.
+
+De día es un barrio de comercios. Cuando cae el sol se transforma: se encienden los neones con letras chinas, los puestos ocupan los carriles laterales y la calle entera se convierte en un comedor al aire libre. Humo, woks a todo fuego, camareros gritando comandas y mesas de plástico a un palmo de los coches.
+
+¿Recordáis a los comerciantes chinos que vivían donde está el Gran Palacio? Cuando Rama primero los trasladó en 1782, se instalaron aquí, en un callejón llamado Sampheng, que todavía existe y sigue siendo un mercado estrechísimo. De ahí creció uno de los barrios chinos más grandes y más antiguos del mundo.
+
+La mayoría eran del sur de China, sobre todo de la zona de Chaozhou. Llegaban sin nada, muchas veces como peones, y levantaron imperios. Gran parte de las grandes fortunas de Tailandia vienen de familias que empezaron en estas calles. La integración fue tan grande que hoy es difícil encontrar en Bangkok a alguien sin algún antepasado chino. El propio rey Taksin era hijo de un inmigrante chino.
+
+La calle Yaowarat se abrió a finales del siglo diecinueve y mide alrededor de un kilómetro y medio. Es curva, y los vecinos dicen que tiene forma de dragón, lo que trae prosperidad a los negocios. Fijaos en la cantidad de tiendas rojas y doradas: son joyerías. Aquí el oro se vende al peso, y su precio en estas tiendas es una referencia para todo el país.`],
+["Cómo cenar en la calle",`La regla de oro: no os sentéis en el primer sitio. Dad una vuelta completa y luego id picando, un plato en cada puesto, para compartir.
+
+Qué buscar. Primero, el guay jub, una sopa de fideos enrollados con caldo de pimienta muy potente y cerdo crujiente. Es un clásico absoluto de esta calle. Segundo, el marisco a la parrilla, con gambas de río enormes, en las esquinas donde veáis camisetas rojas o verdes, que son dos restaurantes rivales puestos uno frente al otro. Tercero, la tortilla de ostras, crujiente por los bordes. Y de postre, bolas de sésamo negro en sopa caliente de jengibre, o pan tostado relleno de crema, que tiene siempre cola.
+
+Cómo elegir: puesto con cola de tailandeses, buena señal. Comida que se cocina delante de vosotros y sale ardiendo, buena señal. Bandeja que lleva rato a temperatura ambiente, mejor no. El hielo en forma de cilindro con agujero es industrial y no da problemas.
+
+Cómo pedir: mai phet significa sin picante, y phet nit noi, un poco picante. Si no decís nada, preparaos.
+
+Llevad efectivo en billetes pequeños. Un plato en la calle cuesta entre cincuenta y ciento cincuenta bahts, es decir, entre uno y cuatro euros. El marisco sube más: preguntad siempre el precio antes si va al peso.
+
+Y dos frases que abren puertas. Para dar las gracias, un hombre dice khop khun khrap y una mujer, khop khun kha. Y aroy mak: está buenísimo.`],
+["El Buda que escondía otro Buda",`Al final de la calle, junto a la gran puerta china, está Wat Traimit. Por la noche estará cerrado, pero merece que os cuente su historia, porque es la mejor del barrio.
+
+Durante mucho tiempo, este templo tuvo un Buda grande de yeso, sin ningún valor. Lo habían traído de otro templo abandonado y ni siquiera tenían sitio para él: estuvo unos veinte años bajo un tejado de chapa.
+
+En 1955 decidieron moverlo a un edificio nuevo. Pesaba más de lo previsto, se rompió una cuerda de la grúa y la estatua cayó al suelo. Se cuenta que además se puso a llover y la dejaron allí hasta el día siguiente. Cuando volvieron, el yeso se había agrietado y por la grieta brillaba algo.
+
+Debajo había un Buda de oro. Mide unos tres metros y pesa cinco toneladas y media. Es la mayor estatua de oro macizo del mundo.
+
+Todo indica que lo cubrieron de yeso para que los birmanos no se lo llevaran cuando atacaron Ayutthaya, en el siglo dieciocho. Los que conocían el secreto murieron, y nadie lo supo durante casi doscientos años.
+
+Para volver al hotel, la estación de metro de Wat Mangkon está a dos pasos, y es preciosa: tiene un dragón en el techo. Si vais a ver el Buda de oro, abre por la mañana, así que podría encajar el día siguiente antes de la casa de Jim Thompson.`]];
+
+CH.thompson = [
+["Lo esencial",`Estáis en un oasis. A cien metros hay centros comerciales y trenes elevados, y aquí hay un jardín selvático con seis casas antiguas de teca de color rojo oscuro. Es la casa de Jim Thompson, y su dueño tuvo una vida de película, con un final que nadie ha conseguido explicar.
+
+Era estadounidense, nacido en 1906 en una familia rica de Delaware. Trabajó como arquitecto en Nueva York y llevaba la vida que se esperaba de él. Pero en la Segunda Guerra Mundial entró en el servicio secreto, el precursor de la CIA. Lo entrenaron para lanzarse sobre Tailandia y, justo cuando iba a hacerlo, Japón se rindió. Llegó a Bangkok con la guerra recién terminada y ya no quiso marcharse.
+
+Entonces descubrió la seda tailandesa. Era un oficio moribundo: las familias tejían a mano y no podían competir con las telas industriales. Thompson vio lo que nadie veía. Se llevó unas muestras a Nueva York y se las enseñó a la directora de la revista Vogue, que quedó encantada. En 1948 fundó su compañía.
+
+El gran empujón llegó con el musical El rey y yo, en Broadway, cuyos trajes se hicieron con sus sedas. En pocos años, un oficio casi desaparecido daba de comer a miles de familias. Lo llamaron el rey de la seda.
+
+La visita de la casa es obligatoriamente con guía del museo, y no la hay en español: elegid inglés o francés. Aprovechad estos capítulos mientras esperáis vuestro turno en el jardín.`],
+["Una casa montada como un puzle",`Thompson seguía siendo arquitecto, y en 1959 terminó esta casa, que es su obra maestra.
+
+No la construyó desde cero. Buscó casas antiguas de teca por todo el país, algunas de más de un siglo, las hizo desmontar y las trajo por el río y los canales. Las casas tradicionales tailandesas son perfectas para eso: están hechas con paneles que encajan, sin clavos. Cuando una familia se mudaba, desmontaba la casa y se la llevaba.
+
+Fijaos en varios detalles. Las paredes no son rectas, se inclinan hacia dentro. Eso da estabilidad y hace que la casa parezca más alta. Está levantada sobre pilares, para protegerse de las inundaciones y dejar pasar el aire. Y el umbral de las puertas es alto: hay que levantar el pie. Tenía una razón práctica, reforzar la estructura y que no se cayeran los niños, y otra espiritual, impedir el paso a los malos espíritus.
+
+Él se permitió algunas libertades. Puso una escalera interior, cuando en las casas tailandesas va por fuera. Y en algunas paredes colocó los paneles del revés, con los relieves mirando hacia dentro, para disfrutarlos desde el salón.
+
+Dentro hay una colección de arte magnífica: budas de más de mil años, porcelana azul y blanca, pinturas sobre tela. Mirad la mesa del comedor: son dos mesas de juego antiguas. Y el orinal de porcelana en forma de gato, para los niños, que es la pieza que más hace reír a todo el mundo.
+
+Aquí cenaba con él medio mundo. Durante años, si eras alguien y pasabas por Bangkok, acababas en esta mesa.`],
+["La desaparición",`En marzo de 1967, Thompson se fue a pasar la Semana Santa con unos amigos a las montañas de Malasia, a un sitio de veraneo entre plantaciones de té llamado Cameron Highlands.
+
+El domingo de Pascua, después de comer, los demás se echaron la siesta. Alguien oyó pasos sobre la grava. Thompson había salido a pasear. Dejó en la casa los cigarrillos y las pastillas que tomaba para el dolor. No volvió nunca.
+
+Lo buscaron cientos de personas: el ejército, la policía, helicópteros, rastreadores indígenas de la selva y hasta videntes. No apareció nada. Ni ropa, ni restos, ni una sola pista.
+
+Las teorías llenan libros. Que se perdió y cayó por un barranco. Que lo atropelló un camión y enterraron el cuerpo. Que lo mató un tigre. Que lo secuestraron por su pasado de espía, en plena guerra de Vietnam, cuando se dice que criticaba la política de su país. O que quiso desaparecer. Un detalle que ha alimentado las leyendas es que un astrólogo le había advertido de que tuviera cuidado al cumplir sesenta y un años. Tenía sesenta y uno.
+
+Mientras no apareciera, la casa se quedó como estaba, y así sigue.
+
+Antes de iros, asomaos al canal que pasa por detrás. Al otro lado vive todavía la comunidad de Ban Krua, musulmanes de origen cham, llegados hace siglos de la zona de Camboya. Ellos fueron los tejedores de Thompson, y él cruzaba cada mañana a ver cómo iba el trabajo. Queda algún taller que sigue tejiendo a mano.
+
+Y otra idea: en ese mismo canal, el Saen Saep, hay barcos públicos que usa la gente para ir a trabajar. Cuestan unos céntimos, van a toda velocidad y salpican. El embarcadero está al lado. Es el atasco más divertido de Bangkok.`]];
+
+CH.mahanakhon = [
+["Lo esencial",`Estáis a punto de subir a uno de los techos de Bangkok. La torre Mahanakhon mide trescientos catorce metros, y su última plataforma está al aire libre.
+
+Miradla primero desde la calle. Parece un rascacielos de cristal normal al que alguien le ha dado un mordisco en espiral. Como si se estuviera pixelando, o como si fuera una torre de bloques a medio deshacer. El arquitecto, el alemán Ole Scheeren, quería que se viera la vida de dentro. Esos huecos son terrazas y balcones de viviendas, colocados en una cinta que sube dando la vuelta al edificio.
+
+Cuando se inauguró, en 2016, fue el edificio más alto de Tailandia. Le duró poco: en 2018 lo superó por muy poco otra torre, junto al río.
+
+El nombre significa gran metrópolis, y es parte del nombre verdadero de la ciudad. Porque Bangkok, en realidad, no se llama Bangkok. Los tailandeses la llaman Krung Thep, la ciudad de los ángeles. Y ese es solo el principio: el nombre ceremonial completo tiene más de ciento cincuenta letras y está en el libro Guinness como el topónimo más largo del mundo. Habla de la ciudad de los ángeles, la gran metrópolis, el hogar del Buda de Esmeralda, la que tiene un palacio que parece la morada de los dioses, construida por el arquitecto divino por orden de Indra. Los niños se lo aprenden cantando.`],
+["Arriba: el suelo de cristal",`Subiréis en un ascensor con pantallas en las paredes, que tarda menos de un minuto en llegar a la planta setenta y cuatro. Notaréis los oídos.
+
+Esa primera planta es interior, con aire acondicionado y ventanales. Es buen sitio para orientarse. Después se sube a la terraza exterior, en la planta setenta y ocho, y ahí está lo que habéis venido a buscar: una bandeja de cristal que sobresale del edificio, a unos trescientos metros de altura. Debajo de vuestros zapatos, la calle.
+
+Os darán unas fundas para los pies, para no rayar el cristal. No se puede llevar el móvil encima en esa zona, para que no se caiga, así que uno hace la foto al otro desde el borde. Si hay viento fuerte, lluvia o tormenta, la cierran, por eso conviene hacerla lo primero, en cuanto lleguéis, y no dejarla para el final.
+
+Un truco para el vértigo: no miréis hacia abajo al entrar. Mirad al horizonte, dad dos pasos, respirad y entonces bajad la vista. Aguanta muchísimo más peso del que podáis imaginar.
+
+Comprobad en vuestra entrada qué incluye y si podéis salir y volver a entrar. Lo normal es quedarse arriba el tiempo que queráis. Habéis comprado la de las cuatro, y el sol se pone hacia las seis, así que tenéis la ciudad de día, al atardecer y de noche con la misma entrada. Es la mejor hora posible.`],
+["Qué se ve desde aquí",`Vamos a leer la ciudad.
+
+Buscad el río, el Chao Phraya, que dibuja una curva enorme como una serpiente. Seguidlo con la vista hacia el norte y llegaréis a la zona donde estuvisteis ayer. Con buena luz se distinguen los tejados del Gran Palacio y la torre de Wat Arun. Todo lo que está dentro de esa curva es la ciudad antigua.
+
+Hacia el otro lado veréis una mancha verde, rectangular, rodeada de rascacielos. Es el parque Lumphini, el Central Park de Bangkok. Lo regaló un rey a la ciudad hace un siglo, y hoy es famoso por unos vecinos muy particulares: lagartos monitores de casi dos metros que se pasean tan tranquilos por el césped.
+
+Más allá, al otro lado, hay una zona con forma de pulmón, rodeada casi entera por el río y casi sin edificios. Es Bang Krachao, una selva con pueblos y caminos para bicicletas, protegida en medio de la ciudad.
+
+Fijaos en que no hay ninguna montaña. Bangkok es completamente plana y está apenas metro y medio por encima del nivel del mar. Se construyó sobre un pantano y se hunde un poco cada año. Estas torres se apoyan en pilotes clavados a decenas de metros en la arcilla.
+
+Y cuando se haga de noche, mirad las avenidas. Los ríos rojos y blancos son los atascos, que desde aquí arriba, y solo desde aquí arriba, son preciosos.
+
+Para cenar, al bajar, tenéis al lado los barrios de Silom y Sathorn. Mañana voláis a las islas, así que es buena noche para cenar bien sin acostarse tarde.`]];
+CH.haadrin = [
+["Lo esencial",`Bienvenidos a Haad Rin, en Koh Phangan, el sitio donde medio mundo ha soñado alguna vez con pasar una Nochevieja.
+
+Estáis en una lengua de tierra muy estrecha con dos playas, una a cada lado. La del amanecer, Haad Rin Nok, es donde está la fiesta. La del atardecer, Haad Rin Nai, es la tranquila. Entre una y otra se tarda diez minutos andando.
+
+La historia de la fiesta empieza a mediados de los años ochenta. No había carretera, casi no había electricidad y los pocos viajeros que llegaban dormían en cabañas de bambú. Cuenta la versión más repetida que un grupo pequeño, unas veinte o treinta personas, celebró una despedida en la playa una noche de luna llena, junto a los bungalows Paradise. Salió tan bien que la repitieron al mes siguiente. Y al otro. Se corrió la voz de mochilero en mochilero, sin internet y sin anuncios. Hoy, en las noches grandes, se juntan miles y miles de personas.
+
+La de luna llena de este mes fue el día veinticuatro, así que la de hoy no es exactamente la Full Moon Party. Es la fiesta de la cuenta atrás de fin de año, en la misma playa, con el mismo formato: una docena de escenarios seguidos, cada uno con su música, pintura fluorescente en la piel y los pies en la arena hasta que sale el sol.
+
+Se paga una entrada en la puerta, unos doscientos bahts en efectivo. Y si no os apetece el lío, un consejo: cenad en el lado tranquilo, acercaos a las once y media, vivid la cuenta atrás y marchaos cuando os canséis. Habréis visto lo mejor.`],
+["Cómo pasarlo bien sin sustos",`Os cuento lo que cualquier amigo que haya ido os diría.
+
+Los cubos. Es la bebida típica: un cubo de playa de plástico con una botella pequeña de licor, refresco, bebida energética, hielo y varias pajitas. Entra como un zumo y lleva muchísimo alcohol. Pedidlo donde abran la botella delante de vosotros, compartidlo y no lo perdáis de vista. Beber agua entre medias es media salvación.
+
+Los pies. Llevad calzado cerrado, aunque sea en la playa. El corte con un cristal en la arena es el accidente más típico de la noche.
+
+El fuego. Veréis combas en llamas y aros ardiendo. Mirad, haced la foto y no saltéis. Las quemaduras de Haad Rin tienen fama en todos los hospitales de la zona.
+
+El mar. No os bañéis de noche si habéis bebido.
+
+Las drogas. Hay policía de paisano, y las penas en Tailandia son durísimas. No aceptéis nada ni guardéis nada de nadie.
+
+Lo que lleváis encima. Dejad los pasaportes en el alojamiento, llevad una foto en el móvil, algo de efectivo repartido y el teléfono en un bolsillo con cremallera. Acordad un punto de encuentro, porque la red se satura a medianoche.
+
+La vuelta. Esa noche los taxis colectivos suben de precio, pero circulan. No alquiléis una moto: las cuestas de esta isla tienen fama, y de noche, con cansancio y arena en el asfalto, no compensa. Además, el seguro no suele cubrir si no tenéis el permiso adecuado.`],
+["La otra Phangan",`Koh Phangan es mucho más que una fiesta. De hecho, la mayoría de los que viven aquí no pisa Haad Rin en todo el año.
+
+El nombre viene de ngan, una palabra del dialecto del sur que describe los bancos de arena que quedan al descubierto cuando baja la marea. Casi toda la isla es selva y montaña, y durante siglos vivió de los cocos y de la pesca.
+
+Mucho antes que los mochileros, tuvo un turista ilustre: el rey Rama quinto, el del palacio con sombrero tailandés. Se enamoró de una cascada de la costa este, Than Sadet, y volvió más de una decena de veces. Dejó sus iniciales grabadas en la roca, y otros reyes después hicieron lo mismo. El nombre significa algo así como el arroyo de la visita real.
+
+En la costa oeste, desde hace décadas, hay toda una comunidad dedicada al yoga y a la vida sana. En la misma isla, a la misma hora, hay gente que se acuesta y gente que se levanta para meditar.
+
+Mañana no tengáis prisa. Dormid, desayunad tarde y daos un baño en la playa del lado del atardecer. Eso sí, mirad el barco: coged uno de primera hora de la tarde, porque hoy es viernes de mercado en Samui y no os lo queréis perder.
+
+Y feliz año. En tailandés se dice sawasdee pi mai.`]];
+
+CH.bophut = [
+["Lo esencial",`Este es uno de los cambios que os he hecho en el plan. Teníais Fisherman's Village para el sábado, pero el mercado nocturno es los viernes, y hoy es viernes. Así que esta es la noche.
+
+Estáis en Bophut, en la costa norte de Samui, en una calle estrecha pegada al mar con casas de madera de dos plantas. Es el único pueblo antiguo de la isla que conserva su aspecto, y tiene más de siglo y medio.
+
+Lo levantaron comerciantes chinos, muchos de la isla de Hainan. Llegaban en sus juncos, los barcos de vela tradicionales, a cargar cocos y algodón. Algunos se quedaron, se casaron con mujeres de aquí y construyeron estas casas: la tienda abajo, la vivienda arriba, todo de madera, con puertas plegables que se abren de par en par. Hoy son restaurantes, pequeños hoteles y tiendas.
+
+El mercado empieza hacia las cinco de la tarde y dura hasta cerca de las once. La calle se corta al tráfico y se llena de puestos de comida, ropa, artesanía y música en directo. Id pronto: a partir de las siete y media cuesta caminar.
+
+Un aviso honesto: hoy es primero de año. Lo normal es que se celebre igual, porque es temporada alta, pero preguntad en el hotel al llegar. Y si no lo hubiera, el pueblo está abierto y precioso de todas formas, con las terrazas sobre la playa.`],
+["Qué comer y qué mirar",`Cenad andando. Empezad por los pinchos de la parrilla, de cerdo o de pollo con salsa satay. Seguid con unas gambas al ajillo, un som tam, que es la ensalada de papaya verde machacada en el mortero, y unas bolas de coco hechas en una plancha con agujeros, que se llaman khanom krok: crujientes por fuera y líquidas por dentro. De postre, mango con arroz glutinoso y leche de coco.
+
+El coco es la firma de Samui. Durante generaciones, la isla vivió de él. Llegó a tener, según dicen, más variedades de palmera que ningún otro lugar del mundo, y enviaba millones de cocos cada mes a Bangkok. Había una norma no escrita que todavía se respeta en parte: ningún edificio debe ser más alto que una palmera. Por eso no veréis torres en la costa.
+
+Cuesta creer lo aislada que estuvo. La carretera que rodea la isla no se hizo hasta los años setenta. Antes, para cruzar de un lado a otro, había que caminar por la selva. El aeropuerto por el que llegasteis ayer, con sus pabellones de paja, lo abrió una compañía privada en 1989, y ahí cambió todo.
+
+Cuando os canséis de la gente, salid a la playa por cualquiera de los callejones. Enfrente, las luces que se ven en el agua son las de Koh Phangan, donde ayer a estas horas empezaba vuestra Nochevieja.
+
+Para regatear, con una sonrisa y sin prisa. Ofreced algo más de la mitad y acabad en medio. Por la comida no se regatea.`]];
+
+CH.hinta = [
+["Lo esencial",`Vais a ver las rocas más fotografiadas y más comentadas de Tailandia. Se llaman Hin Ta y Hin Yai, que significa la roca del abuelo y la roca de la abuela. En cuanto las veáis entenderéis por qué. El abuelo está de pie, muy erguido, y no necesita explicación. La abuela está un poco más abajo, en una grieta entre las rocas, donde rompen las olas.
+
+Son completamente naturales. Es granito, la misma piedra que forma la isla, tallado durante miles de años por el mar, la lluvia y la sal. Nadie las ha tocado.
+
+Pero en Tailandia una roca así no puede quedarse sin leyenda. Cuentan que hace mucho vivía en la costa de enfrente un matrimonio de ancianos, el abuelo Kreng y la abuela Riem. Tenían un hijo en edad de casarse y se embarcaron hacia otra provincia para pedir la mano de una muchacha a su padre. Una tormenta hundió el barco cerca de aquí. Sus cuerpos llegaron a esta playa y se convirtieron en piedra, para demostrarle al padre de la novia que habían venido de verdad y que sus intenciones eran serias.
+
+Los tailandeses lo viven con mucho humor y con cero vergüenza. Veréis a señoras muy mayores muertas de risa haciéndose la foto.
+
+Venid a primera hora, antes de las nueve y media. Hace menos calor, la luz es mejor y no han llegado los autobuses. Con media hora o tres cuartos es suficiente. Cuidado con las rocas mojadas.
+
+A la salida, en los puestos, probad el kalamae: un caramelo blando de coco, arroz y azúcar que se remueve durante horas en grandes calderos. Es el dulce típico de aquí.`],
+["Una parada extra: el monje con gafas de sol",`Os propongo un desvío de diez minutos que no estaba en vuestro plan. Al sur de aquí, siguiendo la carretera, está el templo de Wat Khunaram. Es un templo sencillo, y en una urna de cristal hay un monje sentado en posición de meditación. Lleva así desde 1973. Es su cuerpo, momificado de forma natural.
+
+Se llamaba Luang Pho Daeng. Había sido un hombre normal, con mujer e hijos, y se hizo monje ya mayor, pasados los cincuenta. Se dedicó a la meditación y llegó a ser un maestro muy respetado.
+
+Cuando tenía casi ochenta años, anunció a sus alumnos que su muerte estaba cerca. Pidió que, si su cuerpo se descomponía, lo incineraran, y que si no, lo dejaran a la vista como una lección. Se sentó a meditar, dejó de comer y de hablar, y murió en esa postura. El cuerpo no se descompuso.
+
+Lo de las gafas de sol sorprende. Con el tiempo, los ojos se hundieron, y los monjes se las pusieron para que no impresionara a la gente. El efecto es extraño, entre solemne y moderno.
+
+Para los tailandeses no es algo macabro. Es un recordatorio: todo pasa, también nosotros, y no hay que tenerle miedo. Veréis a familias enteras con niños rezándole con cariño.
+
+Entrad con hombros y rodillas cubiertos, y descalzos. Podéis hacer fotos, con respeto. Es gratis, con un donativo.
+
+Desde aquí, bajad a comer a Lamai, a pie de playa, y descansad las horas de más calor. Por la tarde, los templos del norte.`]];
+
+CH.plailaem = [
+["Lo esencial",`Empezamos la tarde por Wat Plai Laem, que para mí es el templo más bonito de la isla y el que más sorprende. Tres islotes en medio de un lago y, sobre el agua, figuras gigantes de colores.
+
+La blanca, con muchísimos brazos, es Guanyin, la diosa de la compasión. Tiene dieciocho. Su nombre completo significa la que escucha los lamentos del mundo. La leyenda dice que hizo la promesa de no descansar hasta liberar a todos los seres del sufrimiento. Al ver que eran infinitos, su cabeza estalló de pena, y Buda le dio muchas cabezas para escuchar y muchos brazos para ayudar. Por eso cada mano sostiene algo distinto.
+
+Es una figura china, no tailandesa, y eso explica mucho sobre esta isla. Aquí se mezclan sin problema el budismo tailandés y las creencias de los comerciantes chinos que la poblaron. Es la protectora de los marineros, y mucha gente viene a pedirle hijos.
+
+Al otro lado está el gordo que se ríe a carcajadas. Mucha gente cree que es Buda, y no lo es. Es Budai, un monje chino que vivió hace unos mil años, siempre contento, con un saco lleno de cosas para los niños. Tocarle la barriga trae suerte.
+
+En la orilla venden bolsitas de comida para los peces. Echad un puñado y veréis hervir el lago: son peces gato enormes. Dar de comer a los animales es una forma de hacer méritos para la próxima vida.
+
+El templo es moderno, de principios de este siglo, y las pinturas de las paredes son de un artista local. Cierra a las seis, así que venid primero aquí y dejad el Gran Buda para el final.`],
+["El Gran Buda",`A cinco minutos en coche está el símbolo de Samui: el Gran Buda, Wat Phra Yai. Lo visteis desde el avión, porque los vuelos pasan casi por encima, y también desde el barco de ayer.
+
+Es una figura dorada de doce metros, sentada en lo alto de una escalera flanqueada por dos serpientes de siete cabezas. Se construyó en 1972, en un islote que está unido a tierra por un camino.
+
+Fijaos en la postura de las manos. La izquierda descansa en el regazo y la derecha cae sobre la rodilla y toca el suelo con los dedos. Es la más repetida en Tailandia y cuenta un momento concreto. Buda está meditando bajo el árbol y decide no levantarse hasta comprender la verdad. El demonio Mara intenta distraerlo: le manda tentaciones, ejércitos, tormentas, y al final le pregunta quién es testigo de que merece la iluminación. Buda no discute. Toca la tierra con la mano. Y la tierra tiembla y responde: yo soy su testigo.
+
+Alrededor hay una fila de campanas de bronce. Podéis tocarlas con el mazo de madera, una por una: trae suerte y se oye desde lejos.
+
+Subid descalzos. Con el sol fuerte, el suelo quema, otra razón para venir al final de la tarde. Hombros y rodillas cubiertos; si no lleváis nada, prestan o alquilan un pareo.
+
+El sol se pone poco después de las seis. Desde la terraza se ven Koh Phangan y el mar volviéndose naranja. Para cenar, Bophut está a diez minutos, ya sin el gentío del mercado, y ahora sí podéis sentaros con calma en una mesa frente al mar.`]];
+
+CH.islas = [
+["Lo esencial",`Habéis cambiado de mar. Ayer estabais en el golfo de Tailandia y ahora estáis en el Andamán, que ya es océano Índico. Y se nota: el agua tiene otro color, y del mar salen paredes de roca de cien metros cubiertas de selva.
+
+La excursión de las cuatro islas es la clásica de Krabi, y va recorriendo Koh Poda, Koh Kai, que es la isla del Pollo, Koh Tup, y la playa de Phra Nang.
+
+Koh Poda es la de la arena blanca y el pino solitario, con un peñasco enorme delante. La del Pollo se llama así porque una de sus rocas dibuja una cabeza con su cuello. Miradla desde el barco, con un poco de imaginación. Allí se hace snorkel. Y Koh Tup es donde ocurre lo mejor del día.
+
+Cuando baja la marea, aparece una lengua de arena blanca que une varios islotes, y se puede caminar de uno a otro por en medio del mar. Lo llaman Thale Waek, el mar separado, y es una de las imágenes más famosas de Tailandia. Pero solo sale con la marea baja. Por eso, la pregunta más importante que tenéis que hacer al contratar es a qué hora baja la marea ese día y a qué hora llega el barco a Tup. Estáis cerca de luna nueva, así que las mareas son fuertes, y eso juega a vuestro favor.
+
+Un consejo de oro: madrugad. Los grupos llegan entre las diez y las doce. Hay barcas privadas que salen al amanecer, y entre dos o compartida con otra pareja sale mejor de precio de lo que parece. La diferencia entre las ocho y las once es la diferencia entre una isla desierta y una playa en agosto.`],
+["La barca y sus cintas de colores",`Si podéis elegir, id en longtail, la barca de madera de cola larga. Es más lenta y más ruidosa que la lancha, pero es parte del viaje.
+
+Mirad el motor. Es literalmente un motor de coche o de camión, montado sobre un eje, con una hélice en la punta de un tubo larguísimo. El barquero lo levanta y lo gira entero para maniobrar. Es un invento genial para aguas poco profundas, porque puede sacar la hélice casi fuera del agua, y si se estropea, lo arregla cualquier mecánico de pueblo.
+
+Ahora mirad la proa. Todas llevan cintas de colores y guirnaldas de flores. No es un adorno para turistas. Son ofrendas a Mae Ya Nang, el espíritu femenino que protege la barca. Cada una tiene la suya. Los barqueros le rezan antes de salir y cambian las cintas para pedirle buena mar. Por eso, un favor: no piséis la proa ni os sentéis encima, que es su sitio.
+
+Muchos de los barqueros de esta costa son musulmanes, descendientes de malayos, y también respetan esta costumbre antigua, anterior a cualquier religión. Veréis mezquitas en los pueblos, y muchos restaurantes de Ao Nang son halal, sin alcohol.
+
+Lo práctico: bolsa estanca, escarpines si tenéis, porque hay trozos de coral, agua y crema solar que no dañe el coral. Y efectivo para la tasa del parque nacional, que se paga aparte. Según el operador, son entre doscientos y cuatrocientos bahts por persona. Preguntadlo antes.`],
+["De dónde salen estas rocas",`Mientras vais de isla en isla, pensad en qué estáis viendo, porque es una historia increíble.
+
+Hace unos doscientos cincuenta o trescientos millones de años, antes de los dinosaurios, todo esto era el fondo de un mar tropical poco profundo. Había corales, conchas y pequeños organismos con esqueleto de cal. Al morir caían al fondo, capa sobre capa, durante millones de años, hasta formar un bloque de caliza de kilómetros de grosor. Estas montañas están hechas de seres vivos.
+
+Luego, el choque de la India con Asia, el mismo que levantó el Himalaya, rompió y empujó ese bloque hacia arriba. Y la lluvia hizo el resto. El agua disuelve la caliza muy despacio: abre grietas, cuevas y torres. Cuando subió el nivel del mar, los valles se inundaron y solo quedaron fuera las cumbres. Es lo que se llama un paisaje kárstico.
+
+Fijaos en la base de las islas. Todas tienen una muesca, como si alguien las hubiera mordido a ras de agua. Es la erosión de las olas. Y mirad las paredes, con chorreones naranjas, grises y negros: son los minerales que arrastra la lluvia. Las estalactitas que cuelgan por fuera son restos de cuevas cuya pared se cayó.
+
+En algunas grutas veréis andamios de bambú altísimos. Son de los recolectores de nidos de vencejo, que se hacen con la saliva del pájaro. En la cocina china es un manjar carísimo, y hay hombres que se juegan la vida trepando a oscuras para cogerlos.
+
+Una alternativa para que la penséis: mañana vais a ver Phra Nang con calma desde Railay. Si no queréis repetir, preguntad por la excursión a las islas Hong, que tienen una laguna interior a la que se entra por una grieta. Es igual de bonita. Aun así, si es vuestra primera vez, yo haría las cuatro islas.`]];
+
+CH.railay = [
+["Lo esencial",`Habéis llegado en barca porque no hay otra forma. Railay está en tierra firme, no es una isla, pero las montañas la dejan completamente aislada. No hay carretera, no hay coches y las mercancías llegan por la playa.
+
+Son cuatro playas alrededor de una península diminuta. Railay oeste, donde os habrá dejado la barca, es la ancha, la de postal y la de los atardeceres. Railay este es un manglar: no es para bañarse, y allí atracan los barcos que vienen de Krabi ciudad. Detrás está Ton Sai, la de los escaladores. Y al sur, la joya, Phra Nang, que muchas listas colocan entre las playas más bonitas del mundo.
+
+Para llegar a Phra Nang hay que cruzar a Railay este y seguir un camino pegado a la pared de roca, bajo estalactitas, unos diez o quince minutos. Por el camino hay monos. Son simpáticos y son ladrones: nada de comida en la mano ni bolsas de plástico a la vista. No los toquéis, porque un mordisco os obliga a ir al hospital a vacunaros de la rabia.
+
+El orden que os propongo: salid de Ao Nang a las ocho, no a las nueve. Id directos a Phra Nang antes de que lleguen las excursiones, bañaos, y después volved con calma a Railay oeste. El último barco no es el problema; el problema es llenarlo: las barcas salen cuando se juntan unas ocho personas.
+
+Hoy voláis a las nueve y cuarto de la noche, así que tenéis margen, pero estad de vuelta en Ao Nang hacia las dos.`],
+["La cueva de la princesa",`Al final de la playa de Phra Nang hay una cueva que nadie espera. Dentro hay un pequeño altar rodeado de decenas de falos de madera, de todos los tamaños, algunos pintados de colores vivos y otros de más de un metro. No es una broma ni una tienda.
+
+Es un santuario. Phra Nang significa la princesa venerada. Una leyenda cuenta que era una princesa india cuyo barco se hundió aquí, y que su espíritu vive en la cueva. Otra dice que era la esposa de un pescador que se quedó esperándolo hasta su muerte. En todas, protege a la gente del mar.
+
+Los pescadores le traían ofrendas antes de salir: flores, incienso, zumo. Y estos falos de madera, que se llaman lingam, un símbolo que viene de la India, asociado al dios Shiva y a la fertilidad. Se los ofrecen para pedir buena pesca y también para tener hijos. Cuando se cumple la petición, vuelven con otro. Por eso hay tantos.
+
+Podéis mirar y hacer fotos sin problema, pero no toquéis ni os hagáis los graciosos con las ofrendas. La gente de aquí sigue viniendo a rezar.
+
+En el agua, justo delante, veréis barcas que son restaurantes. Llegan por la mañana, se quedan atracadas en la orilla y cocinan a bordo: arroz frito, fideos, mazorcas, batidos de fruta. Pedid con los pies en el mar. Es la comida con mejores vistas del viaje.
+
+Y si tenéis tiempo para una sola cosa más, alquilad un kayak y rodead el peñasco que sale del agua. Desde abajo impresiona el doble.`],
+["Escaladores, y el mirador de la cuerda",`Levantad la vista hacia las paredes y buscad puntitos de colores. Son personas. Railay es uno de los mejores sitios del mundo para la escalada en roca, con cientos de vías.
+
+Los primeros escaladores llegaron a finales de los años ochenta. Encontraron lo que nunca habían visto: paredes verticales de caliza llenas de agujeros y estalactitas para agarrarse, a pie de playa. Hay escuelas que ofrecen bautismos de medio día para gente que no ha escalado nunca, por si volvéis con más tiempo.
+
+Para los inquietos hay un reto gratis. A mitad del camino hacia Phra Nang veréis unas cuerdas que suben por una ladera de barro rojo. Es la subida al mirador y a la laguna. Al mirador se llega en unos veinte minutos, trepando y agarrándose a raíces y cuerdas. Desde arriba se ven las dos playas a la vez, una a cada lado, como en un mapa. Es la mejor foto de Krabi.
+
+Mi consejo: hacedlo solo si está seco, con zapatillas y sin nada en las manos. Con chanclas es una mala idea. A la laguna, que está más allá, no bajéis: es bastante más difícil, y hoy tenéis un avión.
+
+También veréis carteles azules con una ola y una flecha. Marcan la evacuación en caso de tsunami. El veintiséis de diciembre de 2004, el mar golpeó toda esta costa, y desde entonces hay sirenas y rutas señalizadas. No es para preocuparse. Es para saber que, si alguna vez sonara, se sube hacia lo alto y ya está.`]];
+
+CH.tigre = [
+["Lo esencial",`Esta es mi última propuesta, y es para valientes. Teníais la tarde libre hasta el vuelo de las nueve y cuarto, y el templo de la Cueva del Tigre, Wat Tham Suea, os queda casi de camino al aeropuerto.
+
+La cifra que tenéis que saber es mil doscientos sesenta. Son los escalones que suben hasta la cumbre, a unos trescientos metros sobre el valle. Algunos tramos tienen peldaños altísimos, que os llegan casi a la rodilla. Se tarda entre veinticinco y cuarenta y cinco minutos en subir. En el último tramo tendréis que parar varias veces, y todo el mundo lo hace.
+
+Arriba hay un gran Buda dorado sentado al borde del precipicio, una estupa y una terraza con vistas de trescientos sesenta grados: palmeras hasta el horizonte, torres de caliza que salen de la llanura como muelas y, al fondo, el mar de las islas donde estuvisteis ayer. Al atardecer es uno de los mejores momentos de todo el viaje.
+
+Cómo organizarlo. Contratad en Ao Nang un coche con conductor para la tarde, que os espere con las mochilas y luego os deje en el aeropuerto. Salid hacia las tres y media, empezad a subir a las cuatro y cuarto, disfrutad arriba y estad abajo antes de las seis y media. Al aeropuerto hay unos veinte minutos. Llevad una camiseta seca para el avión. La vais a necesitar.
+
+Si hace mucho calor, si ha llovido o si las piernas dicen que no, no pasa nada. Quedaos en la parte de abajo, que también merece la pena, o disfrutad de una última tarde de playa.`],
+["El monje, el tigre y la selva",`El templo lo fundó en los años setenta un monje, Ajahn Jumnean, que buscaba un sitio apartado para meditar. Encontró estas cuevas al pie de la montaña. Hay varias explicaciones del nombre: que un tigre vivía en la cueva principal, que en la piedra hay huellas que parecen garras, o que una roca de dentro tiene forma de pata de tigre. Seguramente hay un poco de todo.
+
+Es un monasterio de la tradición del bosque, una corriente que defiende volver a la vida que llevaba Buda: vivir en la naturaleza, tener lo mínimo y meditar muchas horas. Los monjes y las monjas viven en cabañas pequeñas y en cuevas, repartidas por el valle que hay detrás.
+
+No os vayáis sin ver esa parte. Al lado de la escalera grande hay otra más corta que cruza una colina y baja a una hondonada rodeada de paredes de roca. Es selva virgen, con árboles gigantescos de raíces tan altas como una persona. Hay un sendero circular llano de unos veinte minutos. Casi nadie va, y el silencio impresiona.
+
+La primera cueva, abajo del todo, sigue siendo un lugar de oración. Hay budas, retratos de maestros y, a veces, monjes meditando. Se entra descalzo y en silencio.
+
+Cuidado con los monos de la entrada, que son los más descarados de Krabi. Botellas, gafas y móviles, a la mochila, y la mochila, cerrada. No les enseñéis los dientes: para ellos, una sonrisa es una amenaza.
+
+Y arriba, cuando recuperéis el aliento, pensad en todo lo que habéis visto en nueve días. Os queda una noche en Bangkok y un último regalo: Chongqing, encendida.`]];
+CH.liziba.push(["La ciudad que se mudó",`Mientras esperáis al siguiente tren, os cuento de dónde sale toda esta ciudad vertical, porque casi todo lo que veis tiene menos de treinta años.
+
+Hasta 1997, Chongqing formaba parte de la provincia de Sichuan. Ese año el gobierno chino la separó y le dio el mismo rango que a Pekín, Shanghái y Tianjin: una ciudad que depende directamente del poder central. La razón estaba río abajo. China estaba construyendo la presa de las Tres Gargantas, la central hidroeléctrica más grande del mundo, en el Yangtsé.
+
+El embalse iba a tener más de seiscientos kilómetros de largo, y su cola llega hasta aquí. Al subir el agua, quedaron sumergidas ciudades enteras, cientos de pueblos, templos y campos de cultivo. Hubo que trasladar a más de un millón de personas, y la mayoría vivía dentro del nuevo municipio de Chongqing. Hacía falta una administración fuerte que lo organizara.
+
+A la vez, Pekín quería que el interior del país creciera como ya crecía la costa. Llegó una avalancha de inversión: puentes, autopistas, fábricas de coches y de ordenadores. Durante años se dijo que era la ciudad que más deprisa crecía del planeta. Es fácil que el portátil que tenéis en casa se montara aquí.
+
+Eso explica la mezcla que veis. Abuelos que nacieron en una casa de madera sobre el río viven ahora en un piso treinta. Barrios de escaleras y ropa tendida sobreviven encajados entre torres de cristal. Y nadie parece extrañarse de que un tren pase por el salón del vecino.
+
+Cuando veáis a los mayores jugando a las cartas o al mahjong a la sombra de un viaducto, pensad que ellos han visto las dos ciudades.`]);
+CH.watarun.push(["El rey Taksin, el héroe olvidado",`En este lugar vivió uno de los personajes más fascinantes de la historia tailandesa, y os lo quiero presentar.
+
+Taksin no era noble. Era hijo de un inmigrante chino, recaudador de impuestos, y de una mujer siamesa. Llegó a gobernador y a militar por sus méritos. Cuando los birmanos rodearon Ayutthaya, vio que la ciudad estaba perdida. Rompió el cerco con unos cientos de hombres y se marchó hacia la costa. La capital cayó unos meses después.
+
+En solo siete meses hizo algo que parecía imposible. Reunió un ejército y una flota, subió por el río, derrotó a la guarnición birmana y se proclamó rey. Tenía poco más de treinta años. Como Ayutthaya era un montón de ruinas, eligió esta orilla, Thonburi, más cerca del mar y más fácil de defender. Después pasó quince años en guerra, y dejó un reino más grande que el que había perdido su antecesor.
+
+El final fue triste. Las crónicas cuentan que perdió la razón, que se creía un ser casi divino y que castigaba a los monjes que no se inclinaban ante él. Hubo una rebelión y fue ejecutado en 1782. Su gran amigo y mejor general ocupó el trono: es Rama primero, el fundador de la dinastía actual.
+
+Algunos historiadores creen que lo de la locura se exageró para justificar el cambio. Y hay incluso una leyenda popular que dice que no murió, que ejecutaron a un doble y que él acabó sus días como monje en una cueva del sur.
+
+Hoy es un héroe nacional. Lo veréis en estatuas ecuestres con la espada en alto, y lo adoran especialmente los tailandeses de origen chino, los descendientes de la gente que vais a encontrar esta noche en Chinatown.
+
+Así que, cuando miréis de una orilla a la otra, tenéis la historia completa: aquí, el rey que salvó el país; enfrente, el que se quedó con él.`]);
+CH.chinatown.push(["Los callejones de detrás",`Si os quedan fuerzas, salid de la avenida principal. A diez metros de los neones hay otro barrio.
+
+Hacia el sur, en paralelo, está Sampheng, el callejón original. De noche está medio cerrado, pero de día es un río de gente entre puestos de botones, telas, bisutería y juguetes, tan estrecho que hay que apartarse cuando pasa una moto con cajas. A principios del siglo veinte tenía mala fama: casas de juego, fumaderos de opio y burdeles con un farol verde en la puerta. Todavía hoy, en tailandés antiguo, hablar de una mujer del farol verde es una indirecta.
+
+Un poco más allá, junto al río, está Talat Noi, el barrio de los chatarreros. Allí se desguazaban coches y camiones, y quedan montañas de piezas de motor en la acera. En los últimos años se ha llenado de murales, cafés en casas viejas y galerías pequeñas. Tiene una mansión china de hace dos siglos con un patio en el que, por raro que suene, enseñan a bucear.
+
+Y hacia el este, la calle Soi Nana. Ojo, no es la Nana de Sukhumvit, la de los bares de chicas. Esta es una callecita de antiguas herboristerías chinas convertidas en bares diminutos, con cócteles de hierbas y ginebra local. Es el mejor sitio para la última copa.
+
+Fijaos también en los pequeños altares de las aceras y en las tiendas de papel. Venden dinero falso, coches, móviles y hasta camisas de papel. No son juguetes: se queman para que los antepasados reciban esas cosas en el más allá. Es muy probable que alguien haya mandado ya a su abuelo el último modelo de teléfono.
+
+Y si veis una sopa muy cara anunciada en letras rojas, es de nido de golondrina. En Krabi os contaré de dónde sale. La de aleta de tiburón también se anuncia aún en algún local: mejor pasad de largo, porque está acabando con ellos.`]);
+CH.thompson.push(["Cómo se hace la seda",`En el patio suele haber una demostración de cómo se saca la seda. No paséis de largo, porque es uno de los procesos más curiosos que existen.
+
+Empieza con un gusano que solo come una cosa: hojas de morera. Come día y noche durante un mes y multiplica su peso miles de veces. Cuando está listo, se encierra en un capullo que fabrica con un solo hilo, sin cortes. Ese hilo puede medir varios cientos de metros, y a veces llega casi al kilómetro.
+
+Los capullos se echan en agua caliente para ablandar la especie de goma que los une. Entonces, con un palito, se busca la punta y se tira. Cada hilo es tan fino que hay que juntar muchos para poder tejer.
+
+La seda tailandesa se distingue porque no es perfecta. El hilo es irregular, tiene pequeños nudos, y eso le da una textura rugosa y un brillo particular. Además, en muchas telas el hilo que va a lo largo es de un color y el que va a lo ancho es de otro. Por eso cambia de tono cuando la mueves. Es un buen truco para reconocer la auténtica: si la giráis a la luz y el color no cambia, sospechad.
+
+Durante siglos la tejieron las mujeres del nordeste del país, en telares debajo de la casa, cuando no había trabajo en el arroz. Era ropa para bodas y fiestas. Thompson cambió dos cosas. Introdujo tintes modernos, que no se iban al lavar, y se atrevió con los colores: rosa con naranja, verde con morado. Hoy nos parece lo típico tailandés, pero en buena parte es la mirada de un arquitecto americano.
+
+También hizo algo poco habitual en su época. Las tejedoras trabajaban desde su casa, a su ritmo, y muchas recibieron acciones de la empresa. Algunas de aquellas familias del canal llegaron a hacerse ricas.
+
+La tienda del museo es preciosa y cara. Una corbata o un pañuelo son un buen regalo, y ocupan poco en una mochila.`]);
+CH.mahanakhon.push(["La ciudad vista por capas",`Mientras cae la tarde, jugad a distinguir las capas de Bangkok.
+
+La primera es el agua. Buscad los hilos plateados que se cuelan entre los edificios: son los canales que quedan. Uno de ellos cruza la ciudad de lado a lado y lleva los barcos de esta mañana.
+
+La segunda es el tren elevado. Es la línea gris que serpentea por encima de las avenidas. Se inauguró en 1999, y antes de eso cruzar el centro podía llevar dos o tres horas. Había hasta una brigada de policías de tráfico entrenados para atender partos en los atascos. No es broma: hay cientos de niños nacidos así.
+
+La tercera son los templos, los puntos dorados y rojos entre el cemento. En la ciudad hay más de cuatrocientos.
+
+La cuarta son los fantasmas. En la zona del río se ve un rascacielos de casi cincuenta plantas, con columnas griegas y balcones curvos, vacío y ennegrecido. Es la torre Sathorn Unique. Se estaba terminando en 1997 cuando estalló la gran crisis financiera asiática, que empezó precisamente aquí, en Bangkok. La moneda se hundió, las constructoras quebraron y cientos de obras quedaron a medias. Casi todas se acabaron después. Esa no. Los vecinos dicen que está maldita, porque su sombra cae sobre un antiguo cementerio.
+
+Y la quinta capa no se ve, pero está en todas partes: las casitas de los espíritus. Al pie de casi cada edificio, también de este, hay un altar pequeño sobre un poste, con comida, flores y un refresco rojo con su pajita. Antes de construir, se pide permiso a los espíritus que vivían en el terreno y se les ofrece una casa nueva, para que no se enfaden. Da igual que el edificio cueste cientos de millones. Nadie se atrevería a saltárselo.
+
+¿Por qué el refresco es rojo? Se suele decir que sustituye a las ofrendas de sangre de tiempos muy antiguos. Y porque, al parecer, a los espíritus les gusta el dulce.`]);
+CH.haadrin.push(["Nochevieja, a la tailandesa",`Una curiosidad para esta noche: los tailandeses celebran tres años nuevos.
+
+El primero es el de hoy, el internacional, que es fiesta oficial desde 1941. El segundo es el chino, en enero o febrero, y ya habéis visto en Yaowarat por qué aquí es tan importante. Y el tercero es el suyo de verdad, el Songkran, a mediados de abril. Es la época de más calor, y se celebra con una batalla de agua que dura varios días en la que participa el país entero, con pistolas, cubos y mangueras. Nació de una costumbre muy delicada: verter un poco de agua perfumada en las manos de los mayores para pedirles su bendición.
+
+Otra curiosidad es el año. En Tailandia no estáis a punto de entrar en 2027, sino en 2570. Aquí se cuenta desde la muerte de Buda, quinientos cuarenta y tres años antes que nosotros. Lo veréis en las fechas de los billetes, en los recibos y en las etiquetas de la comida. Que nadie se asuste al ver que el yogur caduca en 2570.
+
+Para muchos tailandeses, la noche de hoy no se pasa en la playa, sino en el templo. Se reúnen para rezar durante el cambio de año y empezar limpios. Por la mañana temprano, los monjes salen descalzos con su cuenco y la gente les da arroz y comida. No piden: hacen un favor. Le dan a quien ofrece la oportunidad de hacer una buena acción.
+
+Si aguantáis despiertos hasta el amanecer, tenéis una suerte. La playa de la fiesta mira al este, así que el primer sol de 2027 sale del mar justo delante de vosotros. En España estarán todavía a medianoche, comiendo las uvas, porque aquí hay seis horas más. Mandadles una foto. Es una buena manera de dar envidia.
+
+Y si queréis uvas, compradlas antes en Bangkok. En la isla no será fácil encontrarlas.`]);
+CH.bophut.push(["Bucaneros, cocos y mochileros",`Os cuento cómo pasó Samui de isla perdida a postal del mundo, porque este pueblo lo vio todo.
+
+En los mapas chinos antiguos ya aparece dibujada, con otro nombre. Era una parada para los barcos que cruzaban el golfo. Los pescadores de Hainan se refugiaban en esta bahía cuando soplaba el monzón, y de esperar pasaron a quedarse. Junto a la orilla tenéis todavía un templo chino pequeño, pintado de rojo, donde daban las gracias por haber llegado vivos.
+
+Durante la mayor parte del siglo veinte, aquí no vino nadie de fuera. No había coches. La gente vivía del coco y del pescado, y el barco a tierra firme podía tardar toda una noche. Los propios vecinos convencieron a los ingenieros y picaron piedra para abrir la carretera a través de la montaña.
+
+A principios de los setenta llegaron los primeros mochileros, escondidos en los barcos que recogían los cocos. Dormían en casas de familias por unas monedas. No había electricidad fija, y uno de los mayores lujos era un ventilador unas horas al día. Corrió la voz en la ruta que iba de Europa a la India y al sudeste asiático, y las familias empezaron a construir cabañas en la playa. Muchos terrenos junto al mar se habían dejado en herencia a los hijos pequeños o a las hijas, porque no servían para plantar cocos. De la noche a la mañana, los hermanos que habían heredado menos se convirtieron en los más ricos.
+
+Hoy la isla recibe a millones de visitantes, tiene hoteles carísimos y hasta series de televisión rodadas en ellos. Pero en esta calle, si levantáis la vista por encima de los carteles y de las bombillas, los tejados y las contraventanas siguen siendo los de aquellos comerciantes.
+
+Buscad alguna puerta abierta. A veces, al fondo de la tienda, se ve a una abuela viendo la tele delante del altar de sus antepasados. Ese es el pueblo de verdad.`]);
+CH.hinta.push(["Una isla de granito",`Os cuento un poco más de estas piedras, porque la isla entera está hecha de ellas.
+
+Samui, Phangan y sus vecinas son las cumbres de una cordillera medio hundida. La roca es granito, que se forma cuando el magma se enfría muy despacio a kilómetros de profundidad. Si os acercáis, veréis los cristales: los blancos y rosados son feldespato, los grises transparentes son cuarzo y los negros brillantes son mica.
+
+Lo interesante es que en Krabi, al otro lado, la roca será completamente distinta. Allí es caliza, hecha en el fondo del mar con restos de seres vivos, y forma paredes verticales y cuevas. Aquí es granito, nacido del fuego, y forma bolas y lomos redondeados. En una semana vais a ver las dos caras de la geología del país.
+
+¿Y por qué bolas? El granito se agrieta en bloques. El agua entra por las grietas y va comiéndose las esquinas, que son la parte más débil. Con miles de años, el cubo se convierte en esfera. Por eso en esta costa hay tantas rocas apoyadas unas en otras que parecen colocadas por un gigante.
+
+También veréis palmeras por todas partes. Fijaos en las que se inclinan sobre el mar: buscan la luz que rebota en el agua. Durante generaciones, el coco se aprovechó entero: el agua para beber, la carne para cocinar, la fibra para hacer cuerdas y colchones, la cáscara para carbón y el tronco para las casas. Regalar un puñado de cocoteros era un buen comienzo para un matrimonio.
+
+Y un aviso de los que se dan poco: no os tumbéis a dormir debajo de una palmera cargada. Un coco pesa más de un kilo y cae desde quince o veinte metros. En los hoteles los cortan a menudo, justo por eso.
+
+Si tenéis hambre, junto a las rocas venden coco fresco, con pajita. Cuando os acabéis el agua, pedid que os lo abran: la carne tierna de dentro se come con cuchara.`]);
+CH.plailaem.push(["Cómo leer un templo",`Ya habéis visto unos cuantos templos en este viaje. Os doy unas claves para que los que queden os digan más.
+
+Las serpientes de las escaleras son los naga. Una leyenda dice que, cuando Buda meditaba, estalló una tormenta, y el rey de las serpientes lo protegió abriendo su capucha como un paraguas. En los templos, las barandillas con forma de naga son un puente entre la tierra y el cielo. Al subir por ellas, dejáis abajo el mundo normal.
+
+Las puntas curvas de los tejados, que parecen un cuerno o la cabeza de un pájaro, se llaman chofa. Representan a Garuda, mitad hombre y mitad águila, que es también el escudo de Tailandia. Lo veréis en los billetes y en los edificios oficiales. Garuda y las serpientes son enemigos eternos, y por eso están siempre los dos.
+
+Las telas naranjas y amarillas atadas a los troncos de los árboles grandes son un hábito de monje. Un árbol así está ordenado, como si fuera un religioso. Es una manera de honrar al espíritu que vive en él y, en los últimos años, también de protegerlo de las talas. Nadie se atreve a cortar a un monje.
+
+Las laminillas de oro pegadas en las estatuas las pone la gente. Se compran por unas monedas y se colocan en la parte del cuerpo que a uno le preocupa: la rodilla, el corazón, la cabeza.
+
+Y los monjes. Casi todos los hombres budistas tailandeses lo son alguna vez, aunque sea unas semanas, normalmente antes de casarse. Es un regalo para la madre, que así gana méritos. No tocan dinero, no comen después del mediodía y no pueden tener contacto físico con mujeres. Si una mujer quiere darles algo, lo deja sobre una tela o se lo pasa a un hombre.
+
+El saludo con las palmas juntas se llama wai. No tenéis que hacerlo primero, pero si os lo hacen, devolvedlo con una pequeña inclinación. Y con una sonrisa, que en este país abre más puertas que el inglés.`]);
+CH.tigre.push(["Para el camino de subida",`Este capítulo es para que lo escuchéis en la escalera, así que respirad y no tengáis prisa.
+
+En el budismo, subir es una forma de meditar. No se trata de llegar antes que nadie. Contad los escalones de diez en diez y cambiad el ritmo cuando lo pida el cuerpo. Los postes llevan pintado el número por el que vais. No os fiéis demasiado de la alegría de los primeros trescientos: los peores están hacia la mitad.
+
+Cada cierto tramo hay un rellano. Usadlos. Bebed a sorbos y mirad hacia atrás, porque a partir de la mitad ya estáis por encima de las copas de los árboles.
+
+Veréis botellas de agua vacías y, a veces, montones de arena o de ladrillos al pie de la escalera. Cuando hay obras arriba, todo sube a mano, y a los visitantes se les invita a cargar con un poco. Quien ayuda a construir un templo gana méritos, y hay quien baja más contento por el ladrillo que por las vistas.
+
+El bosque que os rodea es de los pocos restos de la selva que cubría toda la provincia. Lo que veréis desde arriba, esas filas perfectas de árboles hasta el horizonte, son sobre todo plantaciones. Unas son de caucho, con troncos finos y claros. Otras son de palma de aceite, más bajas y oscuras. En los troncos del caucho se hace un corte en diagonal de madrugada, y la savia blanca gotea en un cuenco de coco. De ahí salen neumáticos, guantes y suelas de zapato. Tailandia es el mayor productor del mundo.
+
+Quedan escalones. Seguid. Cuando lleguéis, quitaos los zapatos, buscad una sombra junto al Buda y sentaos un rato sin hacer ninguna foto. Notaréis que el corazón baja, que corre un aire fresco y que hay mucho silencio.
+
+Para bajar, despacio y agarrados a la barandilla. Las piernas tiemblan, y es más fácil caerse bajando que subiendo. Y mañana, en el avión, acordaos de mí con cariño cuando intentéis levantaros del asiento.`]);
+/* cn:true = usa Apple Maps (Google no va en China) · nuevo:true = añadido al plan original */
+const DAYS = [
+{k:"28", tab:"Lun 28", city:"Chongqing", note:"Escala de día. Aterrizáis a las 5:20 y el vuelo a Bangkok sale a las 16:00. Calculad salir del aeropuerto hacia las 7:00.",
+ plan:[["5:20–7:00","Inmigración y salida del aeropuerto"],["7:00–8:00","Al centro, en metro o en coche"],["8:00–9:30","Kuixinglou, Jiefangbei y desayuno de fideos"],["10:00–11:00","Liziba, el tren que atraviesa el edificio","n"],["11:15–12:15","Comida ligera y vuelta al aeropuerto"],["13:00","En el aeropuerto. Vuelo a las 16:00"],["18:35","Llegada a Bangkok y cena cerca del hotel"]],
+ why:"Cambio Hongyadong por Liziba: Hongyadong lo veréis iluminado el día 6, y de día pierde mucho.",
+ stops:[
+ {id:"kuixing",when:"8:00",name:"Kuixinglou y Jiefangbei",it:"La plaza que es una azotea",info:["Gratis, siempre abierto","De una a otra, 10 min andando"],map:"魁星楼 重庆",cn:true,look:["La barandilla de la plaza: estáis en un piso 22","La torre del reloj de Jiefangbei","Un cuenco de xiaomian en un local de barrio"]},
+ {id:"liziba",when:"10:00",name:"Liziba",it:"El tren que atraviesa un bloque de pisos",nuevo:true,info:["Línea 2 del metro desde Linjiangmen","Mirador gratis, abajo en la calle"],map:"李子坝站 重庆",cn:true,look:["Id en el primer vagón, delante del todo","El mirador de la calle, a la salida de la estación","Los pisos con vecinos encima de la estación"]}]},
+{k:"29", tab:"Mar 29", city:"Bangkok", note:"El día de los templos. Hombros y rodillas cubiertos los dos, y efectivo para Wat Pho y Wat Arun.",
+ plan:[["8:15","En la puerta del Gran Palacio, antes de que abra"],["8:30–10:45","Gran Palacio y Buda de Esmeralda"],["11:00–12:30","Wat Pho y el Buda reclinado"],["12:30–15:30","Comida en Tha Tien y masaje tailandés","n"],["16:00–17:15","Ferry y Wat Arun con mejor luz","n"],["17:45","Atardecer desde la orilla de Tha Tien","n"],["19:30","Cena en la calle en Chinatown","n"]],
+ why:"Muevo Wat Arun a la tarde para evitar el calor y ver ponerse el sol detrás de la torre. Y cambio la cena de Sukhumvit por Chinatown, a dos paradas de metro (de Sanam Chai a Wat Mangkon).",
+ stops:[
+ {id:"palacio",when:"8:30",name:"Gran Palacio",it:"Y el templo del Buda de Esmeralda",info:["500 bahts por persona","Abre 8:30, última entrada 15:30","Reabierto tras los cierres de diciembre"],map:"The Grand Palace Bangkok",link:{href:"https://www.royalgrandpalace.th/en/home",label:"Web oficial"},look:["El Buda de Esmeralda con su traje de la estación fresca","Los gigantes yaksha de las puertas","El mono blanco Hanuman en los murales","La maqueta de Angkor Wat","El palacio europeo con tejado tailandés"]},
+ {id:"watpho",when:"11:00",name:"Wat Pho",it:"El Buda reclinado de 46 metros",info:["300 bahts, en efectivo","Abre a las 8:00","Masaje: unos 420 bahts la hora"],map:"Wat Pho Bangkok",look:["Las plantas de los pies, de nácar","Los 108 cuencos de monedas","Los gigantes de piedra con sombrero de copa","Los ermitaños haciendo estiramientos"]},
+ {id:"watarun",when:"16:00",name:"Wat Arun",it:"El templo del Amanecer, al atardecer",info:["200 bahts, en efectivo","Abre de 8:00 a 18:00","Ferry desde Tha Tien"],map:"Wat Arun Bangkok",look:["Los trozos de platos y tazas de la torre","La escalera casi vertical","La torre a contraluz desde la otra orilla, hacia las 18:00"]},
+ {id:"chinatown",when:"19:30",name:"Chinatown",it:"Cena en la calle, en Yaowarat",nuevo:true,info:["Metro: Wat Mangkon","Llevad billetes pequeños","Platos de 50 a 150 bahts"],map:"Yaowarat Road Bangkok",look:["Los neones de Yaowarat Road","El guay jub, la sopa de pimienta con cerdo crujiente","El dragón del techo de la estación de Wat Mangkon"]}]},
+{k:"30", tab:"Mié 30", city:"Bangkok", note:"Mañana tranquila y tarde en las alturas. La entrada de Mahanakhon la tenéis a las 16:00.",
+ plan:[["10:00–11:30","Casa de Jim Thompson"],["11:30","Paseo en barco público por el canal Saen Saep","n"],["12:00–14:00","Zona Siam y comida"],["14:00–15:15","Descanso y camino a Mahanakhon (tren: Chong Nonsi)"],["16:00–18:45","Mahanakhon: de día, al atardecer y de noche"],["19:30","Cena en Silom o Sathorn"]],
+ why:"Poned Jim Thompson a las 10:00 en vez de a las 9:30, que es cuando suele abrir.",
+ stops:[
+ {id:"thompson",when:"10:00",name:"Casa de Jim Thompson",it:"El rey de la seda que desapareció",info:["Solo con guía del museo, no hay en español","Sin reserva","Tren: National Stadium"],map:"Jim Thompson House Museum Bangkok",link:{href:"https://jimthompsonhouse.org/",label:"Web oficial"},look:["Las paredes inclinadas hacia dentro","El orinal con forma de gato","El canal y el barrio de los tejedores"]},
+ {id:"mahanakhon",when:"16:00 · con entrada",name:"King Power Mahanakhon",it:"El suelo de cristal, a 300 metros",info:["Llegad a las 15:30","Tren: Chong Nonsi","Comprobad qué incluye la entrada"],map:"King Power Mahanakhon",look:["El suelo de cristal lo primero, por si cierra por viento","La curva del río y los templos de ayer","El parque Lumphini","El atardecer, hacia las 18:00"]}]},
+{k:"31", tab:"Jue 31", city:"Koh Phangan", note:"Día de traslados y Nochevieja. Lo único urgente es el barco: reservadlo cuanto antes.",
+ plan:[["Mañana","Desayuno tranquilo y mochilas"],["12:00","Salida hacia el aeropuerto. Con tráfico, mejor antes"],["14:50–16:00","Vuelo a Koh Samui"],["16:45–18:15","Al muelle Big Buddha (Bangrak), muy cerca del aeropuerto"],["18:30","Lancha directa a Haad Rin, 25–30 min","n"],["19:30","Alojamiento, ducha y cena"],["23:30","Cuenta atrás en la playa"]],
+ why:"El ferry de las 17:00 va demasiado justo. Hay lanchas anunciadas a las 18:30 por unos 500 bahts, pero confirmad el horario del día 31 con la compañía.",
+ stops:[
+ {id:"haadrin",when:"Noche",name:"Haad Rin",it:"Nochevieja en la playa",info:["Entrada: unos 200 bahts en efectivo","Calzado cerrado","La Full Moon Party de diciembre fue el 24"],map:"Haad Rin Nok Beach Koh Phangan",look:["Los escenarios seguidos a lo largo de la playa","El lado del atardecer, para cenar tranquilos","El primer amanecer del año sobre el mar"]}]},
+{k:"1", tab:"Vie 1", city:"Koh Samui", note:"Dormir, playa y barco a Samui. Llegad antes de las 18:00: hoy es noche de mercado.",
+ plan:[["Mañana","Dormir y desayunar tarde"],["12:00–14:00","Baño y comida en Phangan"],["15:00 aprox.","Barco a Koh Samui (reservadlo antes)"],["16:30","Hotel y ducha"],["18:00–21:30","Mercado de Fisherman's Village","n"]],
+ why:"El mercado nocturno de Bophut es los viernes. En el plan original ibais el sábado y os lo perdíais.",
+ stops:[
+ {id:"bophut",when:"18:00",name:"Fisherman's Village",it:"El mercado nocturno de los viernes",nuevo:true,info:["Viernes, de 17:00 a 23:00","Al ser Año Nuevo, confirmad en el hotel"],map:"Fisherman's Village Bophut Koh Samui",look:["Las casas de madera de los comerciantes chinos","Las bolas de coco khanom krok","Las luces de Koh Phangan enfrente"]}]},
+{k:"2", tab:"Sáb 2", city:"Koh Samui", note:"Vuelta a la isla: rocas y playa por la mañana, templos al atardecer. Acordad con un conductor el precio de todo el recorrido antes de salir.",
+ plan:[["8:30–9:30","Hin Ta y Hin Yai"],["9:45–10:15","Wat Khunaram, el monje momificado","n"],["10:30–15:00","Playa y comida en Lamai o junto al hotel"],["15:45–16:45","Wat Plai Laem"],["17:00–18:30","Gran Buda y atardecer"],["19:30","Cena frente al mar en Bophut"]],
+ why:"Las rocas primero, con menos calor y sin autobuses. Los templos al final, con mejor luz: Plai Laem antes, porque cierra a las 18:00.",
+ stops:[
+ {id:"hinta",when:"8:30",name:"Hin Ta y Hin Yai",it:"Las rocas del abuelo y la abuela",info:["Gratis","Media hora","Después: Wat Khunaram"],map:"Hin Ta and Hin Yai Rocks Koh Samui",look:["El abuelo, muy tieso, y la abuela, entre las olas","El caramelo de coco kalamae","El monje con gafas de sol de Wat Khunaram"]},
+ {id:"plailaem",when:"15:45",name:"Wat Plai Laem y Gran Buda",it:"La diosa de los 18 brazos",info:["Gratis, con donativo","Plai Laem, de 6:00 a 18:00","Hombros y rodillas cubiertos"],map:"Wat Plai Laem Koh Samui",look:["Qué sostiene cada mano de Guanyin","El Budai de la risa","La mano del Gran Buda que toca la tierra","Las campanas de bronce"]}]},
+{k:"3", tab:"Dom 3", city:"Krabi", note:"Día de viaje de una costa a otra. Coged el ferry con autobús de primera hora: son unas 5 o 6 horas y a veces hay retrasos.",
+ plan:[["7:00–8:00","Recogida en el hotel y muelle"],["Mañana","Ferry a Don Sak y autobús a Krabi, unas 5–6 h"],["15:00","Hotel en Ao Nang"],["17:45","Atardecer en la playa de Ao Nang o Nopparat Thara"],["Tarde","Contratar la barca de mañana y preguntar por la marea","n"],["Noche","Cena de marisco en Nopparat Thara","n"]],
+ why:"Contratad la excursión del lunes hoy mismo, cara a cara y preguntando a qué hora baja la marea en Koh Tup.", stops:[]},
+{k:"4", tab:"Lun 4", city:"Krabi", note:"El gran día de mar. Cuanto más temprano salgáis, menos gente encontraréis.",
+ plan:[["7:00–8:00","Salida en barca, mejor pronto","n"],["Mañana","Koh Poda, isla del Pollo y Koh Tup"],["Con marea baja","Caminar por el mar en Thale Waek"],["Mediodía","Comida y playa"],["15:00","Vuelta y descanso"],["18:15","Atardecer y cena en Ao Nang"]],
+ why:"Si no queréis repetir la playa de Phra Nang, que vais a ver mañana, la alternativa es la excursión a las islas Hong.",
+ stops:[
+ {id:"islas",when:"Mañana",name:"Las 4 islas",it:"Poda, Pollo, Tup y Phra Nang",info:["Tasa del parque aparte: 200–400 bahts según el operador","Preguntad la hora de la marea baja"],map:"Koh Tup Krabi",look:["La lengua de arena de Thale Waek","La roca con forma de pollo","Las cintas de la proa de la barca","La muesca de las olas en la base de las islas"]}]},
+{k:"5", tab:"Mar 5", city:"Krabi", note:"Railay por la mañana y, si las piernas aguantan, la Cueva del Tigre de camino al aeropuerto. Vuelo a las 21:15.",
+ plan:[["7:30","Check-out y mochilas en recepción"],["8:00–13:30","Railay y Phra Nang"],["14:00–15:15","Comida en Ao Nang"],["15:30","Coche con conductor, con las mochilas","n"],["16:15–18:30","Cueva del Tigre, 1.260 escalones","n"],["19:00","Aeropuerto de Krabi"],["21:15–22:40","Vuelo a Bangkok y hotel cerca del aeropuerto"]],
+ why:"La tarde estaba libre. La Cueva del Tigre es para quien esté en forma; si no, última tarde de playa y salida de Ao Nang a las 17:30.",
+ stops:[
+ {id:"railay",when:"8:00",name:"Railay y Phra Nang",it:"La península sin carreteras",info:["Barca desde Ao Nang, unos 15 min","Sale cuando se llena","Volved hacia las 14:00"],map:"Phra Nang Cave Beach",look:["La cueva de la princesa y sus ofrendas","Las barcas restaurante","Los escaladores en las paredes","El mirador de la cuerda, solo con zapatillas y en seco"]},
+ {id:"tigre",when:"16:15",name:"Cueva del Tigre",it:"1.260 escalones hasta las nubes",nuevo:true,info:["Gratis o unos 50 bahts, según la fuente","De 25 a 45 min de subida","Agua, camiseta seca y ojo con los monos"],map:"Tiger Cave Temple Krabi",look:["El Buda dorado al borde del precipicio","El sendero de la selva, detrás del templo","El atardecer sobre las torres de caliza"]}]},
+{k:"6", tab:"Mié 6", city:"Chongqing", note:"Segunda escala, de noche. Aterrizáis a las 16:05 y el vuelo a Madrid sale a las 2:30 del día 7.",
+ plan:[["9:00","En el aeropuerto de Bangkok"],["11:50–16:05","Vuelo a Chongqing"],["17:30–18:30","Al centro"],["18:45–20:15","Hongyadong iluminado y puente de Qiansimen"],["20:15–21:30","Hotpot de despedida"],["21:30","Vuelta al aeropuerto. En la terminal antes de las 23:15"],["2:30","Vuelo a Madrid, llegada a las 8:25"]],
+ why:"Las luces se encienden hacia las 18:00 y se apagan a las 23:00. Si vais justos, haced solo Hongyadong y volved.",
+ stops:[
+ {id:"hongya",when:"18:45",name:"Hongyadong",it:"El acantilado encendido",info:["Gratis, sin reserva","Luces de 18:00 a 23:00","Metro: Xiaoshizi"],map:"洪崖洞 重庆",cn:true,look:["La vista desde el puente de Qiansimen","La puerta del piso 11, que da a otra calle","El rascacielos tumbado de Raffles City","Una olla dividida, mitad picante y mitad suave"]}]}
+];
+const FOOD = [
+{sec:"Chongqing",items:[["Xiaomian","Fideos con aceite de guindilla y pimienta de Sichuan. El desayuno local. Sin picante: «bu la»."],["Hotpot","Olla de caldo hirviendo en la mesa. Pedidla dividida (yuanyang), mitad picante y mitad suave."],["Chaoshou","Raviolis finos en caldo o en aceite rojo."]]},
+{sec:"Bangkok",items:[["Pad kra pao","Carne salteada con albahaca, arroz y huevo frito. Lo que comen los tailandeses a diario."],["Guay jub","Sopa de pimienta con cerdo crujiente. En Yaowarat, Chinatown.","Yaowarat Road Bangkok"],["Boat noodles","Cuencos pequeños de fideos con caldo oscuro. Se piden varios. Junto al Monumento a la Victoria.","Victory Monument Boat Noodle Alley"],["Pad thai","En su versión clásica, con gambas, tamarindo y cacahuete."],["Mango con arroz glutinoso","Con leche de coco. De postre o a cualquier hora."]]},
+{sec:"Koh Samui y Koh Phangan",items:[["Mercado de Thong Sala","En Phangan, para comer antes de coger el barco.","Thong Sala Night Market"],["Pescado a la parrilla en sal","Relleno de citronela, con salsa picante de lima."],["Khanom krok","Bolitas de coco a la plancha. En el mercado del viernes."],["Kalamae","Caramelo de coco. En los puestos de Hin Ta."]]},
+{sec:"Krabi",items:[["Marisco en Nopparat Thara","Restaurantes sencillos junto a la playa, al lado de Ao Nang. Preguntad el precio al peso.","Nopparat Thara Beach Krabi"],["Curry massaman","Suave, con patata y cacahuete. Es del sur y de origen musulmán."],["Roti","Torta fina a la plancha con plátano y leche condensada."],["Barcas restaurante","En la playa de Phra Nang, con los pies en el agua.","Phra Nang Cave Beach"]]}
+];
+/* ---------- Ayudas ---------- */
+const $=id=>document.getElementById(id), G="https://www.google.com/maps/dir/?api=1&destination=", WEB=/github\.io$/.test(location.hostname);
+const ROUTE=(q,cn)=>cn?"https://maps.apple.com/?q="+encodeURIComponent(q):G+encodeURIComponent(q);
+const PHOTOS=q=>"https://www.google.com/search?tbm=isch&q="+encodeURIComponent(q);
+const COORDS={kuixing:[29.5606,106.5771],liziba:[29.5560,106.5345],hongya:[29.5660,106.5757],palacio:[13.7516,100.4915],watpho:[13.7465,100.4930],watarun:[13.7437,100.4889],chinatown:[13.7405,100.5095],thompson:[13.7492,100.5283],mahanakhon:[13.7233,100.5284],haadrin:[9.6757,100.0672],bophut:[9.5597,100.0290],hinta:[9.4530,100.0395],plailaem:[9.5713,100.0670],railay:[8.0057,98.8373],tigre:[8.1265,98.9245]};
+/* Fotos reales de Wikimedia Commons: [archivo, autor, qué se ve]. La primera es la principal */
+const HERO=["Railay Beach 5.jpg","kallerna","Playa de Railay"];
+const PH={
+ kuixing:[["Jiefangbei.jpg","Baycrest","Jiefangbei"],["Jiefangbei night.jpg","Baycrest","La plaza de noche"],["Chongqing Jiefangbei CBD.jpg","Baycrest","Rascacielos del centro"]],
+ liziba:[["A train of Chongqing Rail Transit Line 2 coming through a residential building at Liziba.jpg","Chen Hualin","El tren saliendo del edificio"],["A train of Chongqing Rail Transit Line 2 coming through a residential building at Liziba 2255.jpg","David290","Otra vista del tren"],["Liziba Station.jpg","Prosperity Horizons","La estación de Liziba"]],
+ hongya:[["202308 Hongya Cave at night from Qiansimen Bridge.jpg","Jonashtand","Desde el puente de Qiansimen"],["Chongqing Nightscape.jpg","Jay Huang","El puente y Hongyadong"],["Hongyadong night lights Chongqing.jpg","Lianguanlun","Las casas iluminadas"]],
+ palacio:[["Wat Phra Kaew, Grand Palace, Bangkok, Thailand.jpg","Vyacheslav Argenberg","Wat Phra Kaew"],["Grand Palace Bangkok.jpg","D.Alyoshin","Las estupas del templo"],["0005574 - Wat Phra Kaew 006.jpg","Preecha.MJ","El recinto del palacio"]],
+ watpho:[["Wat Pho, Bangkok, Tailandia, 2013-08-22, DD 06.jpg","Diego Delso","El Buda reclinado"],["Reclining Buddha feet.jpg","Rdsmith4","Las plantas de los pies"],["The Reclining Buddha in Wat Phra Chetuphon (Bangkok, Thailand).JPG","Dudva","De cerca"]],
+ watarun:[["Chao Phraya and Wat Arun (7997321494).jpg","Fabio Achilli","Wat Arun desde el río"],["Wat Arun on the sunset.jpg","Trip.with.taste","Al atardecer, desde un barco"],["Sunset view of Wat Arun in Bangkok.jpg","VN.NguyenDucDuy","Desde la otra orilla"]],
+ chinatown:[["Yaowarat at night (32455695783).jpg","Ninara","Yaowarat de noche"],["Thanon Yaowarat.jpg","Christophe95","Los neones"],["Chinatowns main thoroughfare Thanon Yaowarat (6491934975).jpg","McKay Savage","La avenida principal"]],
+ thompson:[["Jim Thompson House Bangkok, Tahiland (15067629752).jpg","Clay Gilliland","La casa de Jim Thompson"],["Jim Thompson House Bangkok, Tahiland (15064961961).jpg","Clay Gilliland","El complejo de casas"],["Jim Thompson House courtyard 3.JPG","BrokenSphere","El patio"]],
+ mahanakhon:[["Mahanakhon Building ตึกมหานคร Photographed by Trisorn Triboon.JPG","Tris_T7","La torre desde Silom"],["MahaNakhon by kylehase.jpg","Kyle Hasegawa","El mordisco en espiral"],["Maha Nakhon tower Bangkok.jpg","Ninaras","La torre entera"]],
+ haadrin:[["Full-Moon-Party-2016 DSC03482w.jpg","Per Meistrup","La fiesta en la playa del amanecer"],["Hat Rin from above.jpg","zhaffsky","La península desde el aire"],["Full-Moon-Party-buckets DSC03036w.jpg","Per Meistrup","Los puestos de cubos"]],
+ bophut:[["Fishermen`s village - panoramio (1).jpg","Ralf Schmidt","Fisherman's Village"],["Koh Samui, Island, Beach, Thailand.jpg","Vyacheslav Argenberg","Playa de Samui"]],
+ hinta:[["Hin ta hin ja lamai koh samui - panoramio.jpg","Dirk Enthoven","Hin Ta y Hin Yai"],["TH-ko-samui-hin-ta-hin-yai-04.jpg","Balou46","Las rocas de cerca"]],
+ plailaem:[["Wat Plai Laem 04.jpg","Christophe95","Guanyin, en Wat Plai Laem"],["Budda kuju.jpg","Abrget47j","El Gran Buda"],["Wat Plai Laem 09.jpg","Christophe95","Budai, el que se ríe"]],
+ islas:[["Poda island beach.jpg","kallerna","Barcas en Koh Poda"],["Ko Po Da Nok island Thailand 2018 3.jpg","Karelj","La cabeza de pollo"],["Poda Island panorama.jpg","kallerna","Koh Poda, desde Tup"]],
+ railay:[["Railay, Krabi, Thailand.jpg","Vyacheslav Argenberg","Railay"],["Phra Nang beach panorama 1.jpg","kallerna","Playa de Phra Nang"],["Phra Nang cave P1120058.JPG","Deror_avi","La cueva de la princesa"]],
+ tigre:[["Wat Tham Sua 2.jpg","kallerna","El Buda de la cumbre"],["2016-04-08 Tiger Cave Temple 05.jpg","Maksym Kozlenko","El templo"],["Wat Tham Sua 18.jpg","kallerna","Las vistas desde arriba"]]};
+const file=f=>encodeURIComponent(f.replace(/ /g,"_")).replace(/'/g,"%27");
+const page=p=>"https://commons.wikimedia.org/wiki/File:"+file(p[0]);
+const img=(p,w,c)=>`<img class="${c}" alt="${p[2]}" loading="lazy" onerror="this.remove()" src="https://commons.wikimedia.org/wiki/Special:FilePath/${file(p[0])}?width=${w}">`;
+const scene=id=>img(PH[id][0],960,"ph");
+const gallery=id=>`<div class="gal">${PH[id].slice(1).map(p=>`<figure><a href="${page(p)}" target="_blank" rel="noopener">${img(p,500,"")}</a><figcaption>${p[2]}</figcaption></figure>`).join("")}</div>`;
+/* Portada */
+document.querySelector(".hero").insertAdjacentHTML("afterbegin",img(HERO,1280,"heroimg"));
+/* ---------- Estado ---------- */
+const LS={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const TABS=[...DAYS.map(d=>[d.k,d.tab,d.city]),["comer","Comer","Qué pedir"]];
+let cur=LS.get("tai-day",null);
+if(!TABS.some(t=>t[0]===cur)){const n=new Date(),key=n.getMonth()===11||n.getMonth()===0?String(n.getDate()):"";cur=TABS.some(t=>t[0]===key)?key:"28";}
+/* ---------- Audio ---------- */
+const synth=window.speechSynthesis; if(!synth) $("nospeech").hidden=false; else synth.getVoices();
+let speaking=null, keep=[];
+const voice=()=>{const v=synth.getVoices();return v.find(x=>x.lang==="es-ES"&&/enhanced|premium|mejorad/i.test(x.name))||v.find(x=>x.lang.replace("_","-")==="es-ES")||v.find(x=>/^es/i.test(x.lang))||null};
+const words=t=>t.split(/\s+/).length, mins=t=>Math.max(1,Math.round(words(t)/140));
+function reset(){document.querySelectorAll(".play").forEach(b=>{b.classList.remove("on");b.textContent="Escuchar todo"});document.querySelectorAll(".chap").forEach(b=>{b.classList.remove("on","cur");b.querySelector(".ico").textContent="▶"})}
+function stopAll(){speaking=null;keep=[];if(synth)synth.cancel();reset()}
+function speak(key,items,btn,onCh){
+ if(!synth){$("nospeech").hidden=false;return}
+ if(speaking===key){stopAll();return}
+ stopAll();speaking=key;btn.classList.add("on");
+ if(btn.classList.contains("play"))btn.textContent="■ Parar";else btn.querySelector(".ico").textContent="■";
+ const v=voice();
+ items.forEach(([t,x],ci)=>{const parts=(t+". "+x.replace(/\s+/g," ")).match(/[^.!?]+[.!?]*/g);
+  parts.forEach((p,i)=>{const u=new SpeechSynthesisUtterance(p.trim());u.lang="es-ES";if(v)u.voice=v;u.rate=.95;
+   if(!i&&onCh)u.onstart=()=>{if(speaking===key)onCh(ci)};
+   if(ci===items.length-1&&i===parts.length-1)u.onend=()=>{if(speaking===key)stopAll()};
+   keep.push(u);synth.speak(u)})});
+}
+/* ---------- Pintar ---------- */
+function render(){
+ $("tabs").innerHTML=TABS.map(t=>`<button role="tab" type="button" id="tab-${t[0]}" data-k="${t[0]}" aria-selected="${t[0]===cur}">${t[1]}<small>${t[2]}</small></button>`).join("");
+ const act=$("tab-"+cur);$("tabs").scrollLeft=act.offsetLeft-60;
+ const box=$("stops");box.innerHTML="";
+ if(cur==="comer"){$("daynote").textContent="Platos que merece la pena buscar en cada parada. Un puesto con cola de gente local casi nunca falla.";
+  box.innerHTML=FOOD.map(s=>`<section class="foodsec"><h3>${s.sec}</h3><div class="flist">${s.items.map(i=>`<div class="fitem"><b>${i[0]}</b><p>${i[1]}</p>${i[2]?`<a class="btn ghost" href="${ROUTE(i[2])}" target="_blank" rel="noopener">Llévame</a>`:""}</div>`).join("")}</div></section>`).join("");return}
+ const d=DAYS.find(x=>x.k===cur),done=LS.get("tai-done",{});
+ $("daynote").textContent=d.note;
+ box.innerHTML=`<section class="plan"><h2>${d.tab} · ${d.city}</h2><ol>${d.plan.map(p=>`<li><b>${p[0]}</b><span>${p[1]} ${p[2]?'<span class="new">Cambio</span>':""}</span></li>`).join("")}</ol><p class="why"><b>Mi consejo.</b> ${d.why}</p></section>`;
+ d.stops.forEach((s,i)=>{const ch=CH[s.id],tot=ch.reduce((a,c)=>a+words(c[1]),0),el=document.createElement("article");
+  el.className="stop"+(done[s.id]?" done":"");el.id="stop-"+s.id;
+  el.innerHTML=`<div class="scene">${scene(s.id)}<span class="num">${i+1} · ${s.when}</span>${s.nuevo?'<span class="new">Añadido</span>':""}<h2>${s.name}</h2></div>
+  <div class="body"><div class="it">${s.it} <span class="dist" data-dist="${s.id}" hidden></span></div><div class="info">${s.info.map(x=>`<span>${x}</span>`).join("")}</div>
+  ${gallery(s.id)}<div class="actions"><button class="btn play" type="button">Escuchar todo</button><span class="dur">unos ${Math.round(tot/140)} min · ${ch.length} capítulos</span>
+  <a class="btn ghost" href="${ROUTE(s.map,s.cn)}" target="_blank" rel="noopener">Llévame</a><a class="btn ghost" href="${PHOTOS(s.map)}" target="_blank" rel="noopener">Más fotos</a>${s.link?`<a class="btn ghost" href="${s.link.href}" target="_blank" rel="noopener">${s.link.label}</a>`:""}</div>
+  <ol class="chaps">${ch.map((c,k)=>`<li><button class="chap" type="button"><span class="ico">▶</span><span class="ct">${c[0]}</span><span class="cm">${mins(c[1])} min</span></button></li>`).join("")}</ol>
+  <details><summary>Leer el texto y qué mirar</summary><h4>Qué no os podéis perder</h4><ul class="look">${s.look.map(l=>`<li>${l}</li>`).join("")}</ul>${ch.map(c=>`<h4>${c[0]}</h4>`+c[1].split(/\n\s*\n/).map(p=>`<p>${p}</p>`).join("")).join("")}</details>
+  <label class="check"><input type="checkbox" id="chk-${s.id}" ${done[s.id]?"checked":""}> Visto</label></div>`;
+  const cb=[...el.querySelectorAll(".chap")],ttl=k=>k?ch[k][0]:s.name;
+  el.querySelector(".play").onclick=e=>speak(s.id,ch.map((c,k)=>[ttl(k),c[1]]),e.currentTarget,n=>cb.forEach((b,k)=>b.classList.toggle("cur",k===n)));
+  cb.forEach((b,k)=>b.onclick=()=>speak(s.id+k,[[ttl(k),ch[k][1]]],b));
+  el.querySelector("input").onchange=e=>{const o=LS.get("tai-done",{});o[s.id]=e.target.checked;LS.set("tai-done",o);el.classList.toggle("done",e.target.checked)};
+  box.appendChild(el)});
+ geo();
+}
+$("tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;stopAll();cur=b.dataset.k;LS.set("tai-day",cur);render();$("daynote").scrollIntoView({block:"center"})};
+/* ---------- Ubicación (solo versión web) ---------- */
+let here=null;
+function dist(a,b){ const R=6371000, toR=x=>x*Math.PI/180;
+  const dLat=toR(b[0]-a[0]), dLon=toR(b[1]-a[1]);
+  const h=Math.sin(dLat/2)**2+Math.cos(toR(a[0]))*Math.cos(toR(b[0]))*Math.sin(dLon/2)**2;
+  return 2*R }
+const fmt=m=>m<1000?Math.round(m/10)*10+" m":(m/1000).toFixed(m<20000?1:0).replace(".",",")+" km";
+function geo(){if(!here)return;
+ document.querySelectorAll("[data-dist]").forEach(e=>{const c=COORDS[e.dataset.dist];if(c){e.textContent="a "+fmt(dist(here,c));e.hidden=false}});
+ let b=null;DAYS.forEach(d=>d.stops.forEach(s=>{const c=COORDS[s.id];if(!c)return;const m=dist(here,c);if(!b||m<b.m)b={s,m,k:d.k}}));
+ const near=b.m<200;$("geobar").hidden=false;$("geobar").classList.toggle("arrived",near);
+ $("geotxt").textContent=near?`Habéis llegado: ${b.s.name}`:`Lo más cercano: ${b.s.name}, a ${fmt(b.m)}`;
+ $("geogo").onclick=()=>{if(cur!==b.k){stopAll();cur=b.k;render()}$("stop-"+b.s.id).scrollIntoView()}}
+if(WEB&&navigator.geolocation){$("where").hidden=false;
+ $("geostart").onclick=()=>{$("geomsg").textContent="Buscando vuestra posición…";navigator.geolocation.watchPosition(p=>{here=[p.coords.latitude,p.coords.longitude];$("geomsg").textContent="Ubicación activada.";$("geostart").hidden=true;geo()},()=>{$("geomsg").textContent="No hay ubicación. Activadla en Ajustes, Privacidad, Localización, Safari."},{enableHighAccuracy:true,maximumAge:10000,timeout:20000})}}
+$("credits").innerHTML="Fotos de Wikimedia Commons, con licencia libre (autor y licencia en cada enlace): "+[HERO,...Object.values(PH).flat()].map(p=>`<a href="${page(p)}" target="_blank" rel="noopener">${p[1]}, «${p[2]}»</a>`).join(" · ")+".";
+render();
+
+</script></body></html>
